@@ -120,3 +120,10 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-11-28 | dia-18/c4 | Trucco | Allenamento: pesi, corsa, pesca, barretta proteica | Red Bull
 2026-11-28 | dia-18/c5 | Trucco | Borse delle rapine: 2 a testa, furgone 8, passarle al partner | Red Bull
 2026-11-28 | dia-18/c6 | Curiosità | Jason mette su pancia, Lucia reagisce meno | Kotaku
+
+2026-11-29 | dia-19/c1 | Scoperta | Bison da cantiere dello sceriffo registrabile (Mariana) | ComicBook.com
+2026-11-29 | dia-19/c2 | Segreto | Alligatori nelle acque di Leonida | Kotaku
+2026-11-29 | dia-19/c3 | Trucco | Rapine: porta sul retro con snap gun, sicurezza e casseforti | Red Bull Games
+2026-11-29 | dia-19/c4 | Segreto | Key Lento: interni (Rusty Anchor, Cheeky Mutineer) e attività iniziali | Red Bull Games
+2026-11-29 | dia-19/c5 | Trucco | Evitare banche e prestiti fino al Capitolo 3 (pacchi di inchiostro) | Red Bull Games
+2026-11-29 | dia-19/c6 | Curiosità | Profilo criminale: colpi non letali, gomme, partner che copia | Red Bull Games
