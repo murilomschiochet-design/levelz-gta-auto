@@ -1,0 +1,14 @@
+ c1 10:00 UN CAMION DELLA POLIZIA TUO
+    ok: 18.2 s, 10 cenas
+ c2 12:00 ATTENTI ALL'ACQUA
+    ok: 20.3 s, 9 cenas
+ c3 14:30 RAPINA SENZA ALLARME
+    ok: 18.9 s, 8 cenas
+ c4 17:00 NON LASCIARE KEY LENTO
+    ok: 18.6 s, 9 cenas
+ c5 19:30 NON RAPINARE LE BANCHE
+   voz: tentativa 1 falhou (No audio was received. Please verify that your parameters are correct.)
+   não achei "e scappa" na narração: pulei essa cena
+    ok: 19.9 s, 9 cenas
+ c6 22:00 COME FUNZIONA IL PROFILO
+    ok: 19.5 s, 8 cenas

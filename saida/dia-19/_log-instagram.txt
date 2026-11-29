@@ -1,0 +1,10 @@
+ story-c1: preparado (FINISHED), publica 29/11 10:05
+ c1: preparado (FINISHED), publica 29/11 10:00
+ c2: preparado (FINISHED), publica 29/11 12:00
+   tentativa 1 falhou (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","mes); tentando de novo em 30 s
+ c3: preparado (FINISHED), publica 29/11 14:30
+ story-c4: preparado (FINISHED), publica 29/11 17:05
+ c4: preparado (FINISHED), publica 29/11 17:00
+ c5: preparado (FINISHED), publica 29/11 19:30
+ story-c6: preparado (FINISHED), publica 29/11 22:05
+ c6: preparado (FINISHED), publica 29/11 22:00
