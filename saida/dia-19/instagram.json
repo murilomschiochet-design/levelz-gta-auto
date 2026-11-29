@@ -3,25 +3,29 @@
   "container": "18111028664299772",
   "status": "FINISHED",
   "publicar": "2026-11-29T10:05:00+01:00",
-  "publicado": null
+  "publicado": "2026-11-29T16:56+01:00",
+  "media_id": "17886912105527245"
  },
  "c1": {
   "container": "18111028835299772",
   "status": "FINISHED",
   "publicar": "2026-11-29T10:00:00+01:00",
-  "publicado": null
+  "publicado": "2026-11-29T16:56+01:00",
+  "media_id": "18121718351101312"
  },
  "c2": {
   "container": "18111028919299772",
   "status": "FINISHED",
   "publicar": "2026-11-29T12:00:00+01:00",
-  "publicado": null
+  "publicado": "2026-11-29T16:56+01:00",
+  "media_id": "18005724653798282"
  },
  "c3": {
   "container": "18111029171299772",
   "status": "FINISHED",
   "publicar": "2026-11-29T14:30:00+01:00",
-  "publicado": null
+  "publicado": "2026-11-29T16:56+01:00",
+  "media_id": "18399984073200474"
  },
  "story-c4": {
   "container": "18111029321299772",
