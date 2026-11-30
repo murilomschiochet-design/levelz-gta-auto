@@ -127,3 +127,10 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-11-29 | dia-19/c4 | Segreto | Key Lento: interni (Rusty Anchor, Cheeky Mutineer) e attività iniziali | Red Bull Games
 2026-11-29 | dia-19/c5 | Trucco | Evitare banche e prestiti fino al Capitolo 3 (pacchi di inchiostro) | Red Bull Games
 2026-11-29 | dia-19/c6 | Curiosità | Profilo criminale: colpi non letali, gomme, partner che copia | Red Bull Games
+
+2026-11-30 | dia-20/c1 | Scoperta | Bancomat con gancio da traino e bombe adesive (20.000$) | GamingBible
+2026-11-30 | dia-20/c2 | Segreto | Missione secondaria con Red Hulk | Kotaku
+2026-11-30 | dia-20/c3 | Trucco | Garage delle case ricche con lo slim jim: auto da vendere | GamingBible
+2026-11-30 | dia-20/c4 | Segreto | Radio anni 80 con Weird Al | Kotaku
+2026-11-30 | dia-20/c5 | Trucco | Equipaggiamento dal sedile e motore acceso con doppio Y | Pure Xbox
+2026-11-30 | dia-20/c6 | Curiosità | Lanciare spazzatura e lucertole; sigaretta vicino alla benzina | Kotaku / Pure Xbox
