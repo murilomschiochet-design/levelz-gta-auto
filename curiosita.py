@@ -36,6 +36,12 @@ VELOCIDADE = "+18%"
 PAUSA_MAX = 0.08          # silêncio máximo entre palavras (s)
 CENA_DUR = 3.4            # cada cena do banco tem 3,5 s
 FONTE = "Anton"           # modelo/fonts/Anton-Regular.ttf (instalada no workflow)
+FLASH_N = int(CONFIG.get("curiosita_flashes", 5))      # abertura: cortes rápidos com flash + clique de câmera
+FLASH_DUR = 0.2
+# "faixas": título fixo numa faixa preta em cima, gameplay no meio, legenda numa faixa preta embaixo (estilo dos shorts
+# de "final explicado" que bombam); "tela_cheia": o estilo antigo (gameplay na tela toda, legenda no meio)
+LAYOUT = CONFIG.get("curiosita_layout", "faixas")
+MEIO_Y, MEIO_H = 470, 1060        # faixa do meio (gameplay) no layout "faixas"
 
 
 def rodar(cmd):
@@ -110,8 +116,12 @@ def ts(s):
     return f"{int(h)}:{int(m):02d}:{s:05.2f}"
 
 
-def legenda_ass(palavras, texto, gancho, fim, destino):
-    """Grupos de até 3 palavras no meio da tela (quebra na pontuação do texto); a palavra falada fica amarela."""
+def legenda_ass(palavras, texto, gancho, fim, destino, off=0.0, intro=None):
+    """Grupos de até 3 palavras no meio da tela (quebra na pontuação do texto); a palavra falada fica amarela.
+    off = atraso da narração; intro = duração da abertura com flashes (o gancho pulsa nela)."""
+    intro = off if intro is None else intro
+    for p in palavras:
+        p["t"] += off
     tokens = texto.split()
     if len(tokens) == len(palavras):
         for p, tk in zip(palavras, tokens):
@@ -128,15 +138,30 @@ def legenda_ass(palavras, texto, gancho, fim, destino):
             atual = []
     esc = lambda s: s.replace("{", "(").replace("}", ")").upper()
     linhas = []
-    if gancho:
-        linhas.append(f"Dialogue: 1,{ts(0)},{ts(3.2)},Gancho,,0,0,0,,{{\\an5\\pos(540,330)\\fad(0,250)"
-                      f"\\t(0,180,\\fscx110\\fscy110)\\t(180,320,\\fscx100\\fscy100)}}{esc(gancho)}")
+    faixas = LAYOUT == "faixas"
+    if gancho and faixas:
+        # título FIXO o vídeo todo na faixa de cima; *palavra* fica amarela; pulsa a cada flash
+        tit = re.sub(r"\*(.+?)\*", lambda m: "{\\c&H00D6FF&}" + m.group(1) + "{\\c&HFFFFFF&}", esc(gancho))
+        bate = "".join(f"\\t({k * 200},{k * 200 + 60},\\fscx112\\fscy112)\\t({k * 200 + 60},{k * 200 + 160},\\fscx100\\fscy100)"
+                       for k in range(int(intro / 0.2)))
+        linhas.append(f"Dialogue: 1,{ts(0)},{ts(fim)},Titolo,,0,0,0,,{{\\an5\\pos(540,{MEIO_Y // 2 + 10}){bate}}}{tit}")
+        cta = max(6.0, fim * 0.45)          # botão "SEGUI" no meio do vídeo
+        linhas.append(f"Dialogue: 2,{ts(cta)},{ts(cta + 1.4)},Cta,,0,0,0,,{{\\an5\\pos(540,{MEIO_Y + MEIO_H // 2})\\fad(80,150)"
+                      f"\\fscx60\\fscy60\\t(0,140,\\fscx112\\fscy112)\\t(140,260,\\fscx100\\fscy100)}}  + SEGUI  ")
+    elif gancho:
+        # entra GRANDE já no 1º flash e "bate" a cada clique, depois assenta e fica até 2 s depois da voz começar
+        bate = "".join(f"\\t({k * 200},{k * 200 + 60},\\fscx118\\fscy118)\\t({k * 200 + 60},{k * 200 + 160},\\fscx104\\fscy104)"
+                       for k in range(int(intro / 0.2)))
+        linhas.append(f"Dialogue: 1,{ts(0)},{ts(intro + 2.2)},Gancho,,0,0,0,,{{\\an5\\pos(540,330)\\fad(0,250)"
+                      f"\\fscx135\\fscy135{bate}\\t({int(intro * 1000)},{int(intro * 1000) + 200},\\fscx100\\fscy100)}}{esc(gancho)}")
     for gi, g in enumerate(grupos):
         for i, p in enumerate(g):
             prox = g[i + 1]["t"] if i + 1 < len(g) else (grupos[gi + 1][0]["t"] if gi + 1 < len(grupos) else fim)
             txt = " ".join(("{\\c&H00E5FF&}" + esc(q["w"]) + "{\\c&HFFFFFF&}") if q is p else esc(q["w"]) for q in g)
             pop = "\\t(0,90,\\fscx110\\fscy110)\\t(90,160,\\fscx100\\fscy100)" if i == 0 else ""
-            linhas.append(f"Dialogue: 0,{ts(p['t'])},{ts(prox)},Legenda,,0,0,0,,{{\\an5\\pos(540,960){pop}}}{txt}")
+            ly = MEIO_Y + MEIO_H + (1920 - MEIO_Y - MEIO_H) // 2 if faixas else 960
+            estilo = "LegFaixa" if faixas else "Legenda"
+            linhas.append(f"Dialogue: 0,{ts(p['t'])},{ts(prox)},{estilo},,0,0,0,,{{\\an5\\pos(540,{ly}){pop}}}{txt}")
     cab = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080
@@ -147,6 +172,9 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Legenda,{FONTE},138,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,10,4,5,50,50,0,1
+Style: LegFaixa,{FONTE},128,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,2,0,1,6,0,5,50,50,0,1
+Style: Titolo,{FONTE},126,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,2,0,1,6,0,5,60,60,0,1
+Style: Cta,{FONTE},96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00141414,0,0,0,0,100,100,4,0,3,22,0,5,50,50,0,1
 Style: Gancho,{FONTE},124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,2,0,1,10,0,5,50,50,0,1
 
 [Events]
@@ -221,31 +249,69 @@ def plano_de_cenas(s, palavras, fim, banco):
 def gerar_short(s, pasta, banco):
     base = os.path.join(pasta, f"_{s['id']}-voz")
     palavras = narrar(s["texto"], base)
-    fim = duracao(base + ".mp3") + 0.5
-    ass = os.path.join(pasta, f"_{s['id']}.ass")
-    legenda_ass([dict(p) for p in palavras], s["texto"], s.get("gancho", ""), fim, ass)
+    voz_dur = duracao(base + ".mp3")
+    fim = voz_dur + 0.5
     plano = plano_de_cenas(s, palavras, fim, banco)
+    off = FLASH_N * FLASH_DUR if FLASH_N else 0.0          # abertura com flashes POR CIMA da narração (voz já no 0 s)
+    ass = os.path.join(pasta, f"_{s['id']}.ass")
+    legenda_ass([dict(p) for p in palavras], s["texto"], s.get("gancho", ""), fim, ass, 0.0, off)
     pasta_cenas = os.path.join(BASE, "saida", "_cenas")
     os.makedirs(pasta_cenas, exist_ok=True)
     por_id = {c["id"]: c for c in banco}
+    # abertura: FLASH_N cortes de FLASH_DUR s de cenas diferentes do próprio short, com flash branco e zoom
+    distintas = list(dict.fromkeys(cid for cid, _ in plano))
+    intro = [(distintas[(k * 2) % len(distintas)], FLASH_DUR) for k in range(FLASH_N)] if FLASH_N else []
+    resto = off                                            # o 1º segundo das cenas normais vira os flashes
+    while resto > 0.01 and plano:
+        cid, d = plano[0]
+        if d - resto > 0.3:
+            plano[0] = (cid, d - resto)
+            resto = 0
+        else:
+            plano.pop(0)
+            resto -= d
+    off_voz = 0.0
     entradas, partes = [], []
-    for i, (cid, d) in enumerate(plano):
+    for i, (cid, d) in enumerate(intro + plano):
         arq = os.path.join(pasta_cenas, cid + ".mp4")
         baixar(por_id[cid]["url"], arq)
-        entradas += ["-t", f"{d:.3f}", "-i", arq]
-        partes.append(f"[{i}:v]scale=1080:1920,setsar=1,fps=30,trim=duration={d:.3f},setpts=PTS-STARTPTS[v{i}];"
-                      f"[{i}:a]aresample=48000,apad,atrim=duration={d:.3f},asetpts=PTS-STARTPTS,volume=0.10[a{i}];")
-    n = len(plano)
+        flash = i < len(intro)
+        entradas += (["-ss", "1.2"] if flash else []) + ["-t", f"{d:.3f}", "-i", arq]
+        efeito = ",scale=1250:2222,crop=1080:1920,setsar=1,fade=t=in:st=0:d=0.07:color=white" if flash else ""
+        if LAYOUT == "faixas":       # a cena vira a faixa do meio, com fundo preto em cima e embaixo
+            efeito += f",crop=1080:{MEIO_H}:0:(ih-{MEIO_H})/2,pad=1080:1920:0:{MEIO_Y}:color=0x0A0A0C,setsar=1"
+        partes.append(f"[{i}:v]scale=1080:1920,setsar=1,fps=30{efeito},trim=duration={d:.3f},setpts=PTS-STARTPTS[v{i}];"
+                      f"[{i}:a]aresample=48000,apad,atrim=duration={d:.3f},asetpts=PTS-STARTPTS,volume={0 if flash else 0.10}[a{i}];")
+    n = len(intro) + len(plano)
     entradas += ["-i", base + ".mp3"]
     filtro = "".join(partes) + "".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[vc][ac];"
     filtro += f"[vc]subtitles='{os.path.basename(ass)}':fontsdir='../../modelo/fonts'[vf];"   # cwd = saida/dia-XX
-    filtro += f"[{n}:a]volume=1.6,apad[vz];[ac][vz]amix=inputs=2:duration=first:normalize=0[af]"
+    filtro += f"[{n}:a]volume=1.6,adelay={int(off_voz * 1000)}:all=1,apad[vz];"
+    # efeitos sonoros: clique de câmera em cada flash, impacto quando a voz entra, whoosh em cada troca de cena
+    sons = []
+    for k in range(len(intro)):
+        sons.append(("flash" if k == len(intro) - 1 else "scatto", k * FLASH_DUR, 0.7))   # um pouco mais baixo: a voz já fala
+    if intro:
+        sons.append(("boom", off, 0.6))
+    if LAYOUT == "faixas" and s.get("gancho"):
+        sons.append(("scatto", max(6.0, fim * 0.45), 0.6))      # clique junto do botão "SEGUI"
+    t = off
+    for cid, d in plano[:-1]:
+        t += d
+        sons.append(("whoosh", t - 0.15, 0.35))
+    k0 = n + 1
+    for j, (nome, quando, vol) in enumerate(sons):
+        entradas += ["-i", os.path.join(BASE, "assets", "sfx", nome + ".wav")]
+        filtro += f"[{k0 + j}:a]aresample=48000,volume={vol},adelay={int(max(0, quando) * 1000)}:all=1[s{j}];"
+    mix = "[ac][vz]" + "".join(f"[s{j}]" for j in range(len(sons)))
+    filtro += f"{mix}amix=inputs={2 + len(sons)}:duration=first:normalize=0[af]"
     saida = os.path.join(pasta, f"{s['id']}.mp4")
     r = subprocess.run(["ffmpeg", "-y", "-v", "error"] + entradas + ["-filter_complex", filtro, "-map", "[vf]", "-map", "[af]",
                         "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-maxrate", "3500k", "-bufsize", "7M",   # < 10 MB (TikTok)
                         "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", saida],
                        cwd=pasta, capture_output=True, text=True, encoding="utf-8", errors="replace")
     if r.returncode != 0:
+        open(os.path.join(pasta, "_erro.txt"), "w", encoding="utf-8").write(filtro + "\n\n" + r.stderr)
         raise RuntimeError(r.stderr[-600:])
     for a in (base + ".mp3", ass):
         os.remove(a)
