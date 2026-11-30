@@ -1,0 +1,19 @@
+ c1 10:00 SVUOTA I BANCOMAT!
+   voz: tentativa 1 falhou (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)
+   voz: tentativa 2 falhou (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)
+    ok: 18.0 s, 9 cenas
+ c2 12:00 RED HULK IN GTA 6?!
+   voz: tentativa 1 falhou (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)
+    ok: 17.7 s, 8 cenas
+ c3 14:30 SOLDI DAI GARAGE
+    ok: 16.9 s, 9 cenas
+ c4 17:00 WEIRD AL IN GTA 6
+    ok: 18.6 s, 9 cenas
+ c5 19:30 TRUCCO: MOTORE ACCESO
+   voz: tentativa 1 falhou (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)
+   voz: tentativa 2 falhou (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)
+    ok: 17.2 s, 8 cenas
+ c6 22:00 PUOI LANCIARE TUTTO
+   voz: tentativa 1 falhou (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)
+   voz: tentativa 2 falhou (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)
+    ok: 18.2 s, 8 cenas
