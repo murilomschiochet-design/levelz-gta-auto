@@ -134,3 +134,44 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-11-30 | dia-20/c4 | Segreto | Radio anni 80 con Weird Al | Kotaku
 2026-11-30 | dia-20/c5 | Trucco | Equipaggiamento dal sedile e motore acceso con doppio Y | Pure Xbox
 2026-11-30 | dia-20/c6 | Curiosità | Lanciare spazzatura e lucertole; sigaretta vicino alla benzina | Kotaku / Pure Xbox
+
+2026-12-01 | tt-01/c1 | Scoperta | Il quadro di Undead Nightmare (TikTok) | KeenGamer
+2026-12-01 | tt-01/c2 | Segreto | L'uovo sulla torre (TikTok) | GamingBible
+2026-12-01 | tt-01/c3 | Trucco | Biscotti per i cani (TikTok) | The Tab
+2026-12-01 | tt-01/c4 | Segreto | La cassaforte del Marbelle (TikTok) | GTA Side
+2026-12-01 | tt-01/c5 | Trucco | I colori del Focus (TikTok) | The Tab
+2026-12-01 | tt-01/c6 | Curiosità | Tootsie la mucca (TikTok) | GTA Side
+2026-12-01 | tt-01/c7 | Segreto | La caccia di Hyde Island (TikTok) | GTA Side
+2026-12-01 | tt-01/c8 | Trucco | Gli auricolari (TikTok) | The Tab
+2026-12-02 | tt-02/c1 | Scoperta | L'isola dei cani (TikTok) | GTA Side
+2026-12-02 | tt-02/c2 | Segreto | La Llorona (TikTok) | Happy Gamer
+2026-12-02 | tt-02/c3 | Trucco | Il colore della zona (TikTok) | The Tab
+2026-12-02 | tt-02/c4 | Segreto | The Final Flush (TikTok) | GTA Side
+2026-12-02 | tt-02/c5 | Trucco | Afferra e spingi (TikTok) | The Tab
+2026-12-02 | tt-02/c6 | Curiosità | Il limite dei contanti (TikTok) | Everything Edinburgh
+2026-12-02 | tt-02/c7 | Segreto | Il bunker presidenziale (TikTok) | GTA Side
+2026-12-02 | tt-02/c8 | Trucco | Spaventa i cani (TikTok) | The Tab
+2026-12-03 | tt-03/c1 | Scoperta | La base aerea Mile Zero (TikTok) | GTA Side
+2026-12-03 | tt-03/c2 | Segreto | Il rituale di Capri (TikTok) | GTA Side
+2026-12-03 | tt-03/c3 | Trucco | Le stelle della polizia (TikTok) | The Tab
+2026-12-03 | tt-03/c4 | Segreto | Lo yacht di Michael (TikTok) | GTA Side
+2026-12-03 | tt-03/c5 | Trucco | I segni dei colpi (TikTok) | The Tab
+2026-12-03 | tt-03/c6 | Curiosità | Il legame con Lucia (TikTok) | Thumb Wars
+2026-12-03 | tt-03/c7 | Segreto | Love Fist (TikTok) | GTA Side
+2026-12-03 | tt-03/c8 | Trucco | La barca col pilota automatico (TikTok) | GTABase
+2026-12-04 | tt-04/c1 | Scoperta | Libera l'orca (TikTok) | GTA Side
+2026-12-04 | tt-04/c2 | Segreto | La casa di Breaking Bad (TikTok) | GTA Side
+2026-12-04 | tt-04/c3 | Trucco | Le armi dei nemici (TikTok) | The Tab
+2026-12-04 | tt-04/c4 | Segreto | La suoneria di Michael (TikTok) | GTA Side
+2026-12-04 | tt-04/c5 | Trucco | Il cruise control (TikTok) | The Tab
+2026-12-04 | tt-04/c6 | Curiosità | Tenebrae Lux (TikTok) | Leonida Verse
+2026-12-04 | tt-04/c7 | Segreto | Il sogno alieno (TikTok) | GTA Side
+2026-12-04 | tt-04/c8 | Trucco | Studia gli animali (TikTok) | Thumb Wars
+2026-12-05 | tt-05/c1 | Scoperta | Il bowling di Port Gellhorn (TikTok) | GTA Side
+2026-12-05 | tt-05/c2 | Segreto | Il fumetto RX-Men (TikTok) | GTA Side
+2026-12-05 | tt-05/c3 | Trucco | Il sedile posteriore (TikTok) | The Tab
+2026-12-05 | tt-05/c4 | Segreto | La sensitiva del distributore (TikTok) | GTA Side
+2026-12-05 | tt-05/c5 | Trucco | Danni ridotti (TikTok) | The Tab
+2026-12-05 | tt-05/c6 | Curiosità | Personaggi di notte (TikTok) | Thumb Wars
+2026-12-05 | tt-05/c7 | Segreto | Gli ippopotami viola (TikTok) | GTA Side
+2026-12-05 | tt-05/c8 | Trucco | Spara alle gomme (TikTok) | GTABase
