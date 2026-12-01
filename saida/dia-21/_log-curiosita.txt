@@ -1,0 +1,12 @@
+ c1 10:00 IL *TUNNEL* FINTO DI VICE CITY
+    ok: 17.8 s, 11 cenas
+ c2 12:00 IL PALLONE *SPIA* DELLE KEYS
+    ok: 17.9 s, 11 cenas
+ c3 14:30 TROVA GLI EVENTI CON *L3+R3*
+    ok: 18.3 s, 11 cenas
+ c4 17:00 LA CACCIA ALLO *SKUNK APE*
+    ok: 18.8 s, 10 cenas
+ c5 19:30 L'ERRORE DA NON FARE IN *FUGA*
+    ok: 17.1 s, 10 cenas
+ c6 22:00 NON PUOI MANGIARE GLI *SPAGHETTI*
+    ok: 19.7 s, 11 cenas
