@@ -175,3 +175,9 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-05 | tt-05/c6 | Curiosità | Personaggi di notte (TikTok) | Thumb Wars
 2026-12-05 | tt-05/c7 | Segreto | Gli ippopotami viola (TikTok) | GTA Side
 2026-12-05 | tt-05/c8 | Trucco | Spara alle gomme (TikTok) | GTABase
+2026-12-01 | dia-21/c1 | Scoperta | Il tunnel finto (murale) di Vice City | Kotaku
+2026-12-01 | dia-21/c2 | Segreto | Il pallone spia gigante delle Keys | Kotaku
+2026-12-01 | dia-21/c3 | Trucco | L3+R3 per sentire la direzione dei rumori/eventi | Inven Global
+2026-12-01 | dia-21/c4 | Segreto | Caccia allo Skunk Ape a Grassrivers (nove effigie) | Kotaku
+2026-12-01 | dia-21/c5 | Trucco | Comandi del partner (destra sulla croce): distrarre, guidare, vendere | Inven Global
+2026-12-01 | dia-21/c6 | Curiosità | Non puoi sederti a mangiare spaghetti; cibo ripetuto | Kotaku

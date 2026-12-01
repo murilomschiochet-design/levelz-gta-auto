@@ -1,0 +1,403 @@
+{
+ "dia": 21,
+ "data": "2026-12-01",
+ "formato": "curiosita",
+ "shorts": [
+  {
+   "id": "c1",
+   "hora": "10:00",
+   "curiosita": true,
+   "tag": "Scoperta",
+   "titulo": "Il tunnel finto di Vice City",
+   "gancho": "IL *TUNNEL* FINTO DI VICE CITY",
+   "texto": "Attenzione: a Vice City c'è un tunnel finto, e tutti ci sbattono contro! Si trova nel Decor District, vicino a Stockyard. È un murale dipinto, un tunnel realistico, un po' più chiaro dell'ambiente intorno. Se vai veloce, ti sembra vero e vai dritto contro il muro. Come Willy il Coyote nei cartoni. Ci sei già caduto anche tu?",
+   "cenas": [
+    {
+     "de": "Attenzione a Vice City",
+     "cena": "20261122-230202-041"
+    },
+    {
+     "de": "c'è un tunnel finto",
+     "cena": "20261122-230202-044"
+    },
+    {
+     "de": "e tutti ci sbattono contro",
+     "cena": "20261122-230202-042"
+    },
+    {
+     "de": "Si trova nel Decor District",
+     "cena": "20261122-230202-047"
+    },
+    {
+     "de": "vicino a Stockyard",
+     "cena": "20261122-230202-048"
+    },
+    {
+     "de": "È un murale dipinto",
+     "cena": "20261123-091830-066"
+    },
+    {
+     "de": "un tunnel realistico",
+     "cena": "20261122-230202-045"
+    },
+    {
+     "de": "Se vai veloce",
+     "cena": "20261123-091830-057"
+    },
+    {
+     "de": "e vai dritto contro il muro",
+     "cena": "20261123-091830-058"
+    },
+    {
+     "de": "Come Willy il Coyote",
+     "cena": "20261123-091830-064"
+    },
+    {
+     "de": "Ci sei già caduto",
+     "cena": "20261123-091830-061"
+    }
+   ],
+   "titulo_yt": "GTA 6: il TUNNEL FINTO di Vice City in cui cadono tutti 😱 #Shorts",
+   "descricao": "Il murale-tunnel del Decor District di Vice City in GTA 6 inganna chi va veloce. Fonte: Kotaku.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Ci sei già caduto? 😂 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://kotaku.com/everyones-getting-trolled-by-gta-6s-looney-toons-tunnel-2001000177"
+  },
+  {
+   "id": "c2",
+   "hora": "12:00",
+   "curiosita": true,
+   "tag": "Segreto",
+   "titulo": "Il pallone spia delle Keys",
+   "gancho": "IL PALLONE *SPIA* DELLE KEYS",
+   "texto": "Nessuno ha capito cosa sia quel pallone gigante nelle Keys! Sembra un dirigibile, ma è un pallone spia. Lo vedi da chilometri, su un'isola vicino all'acqua, con due guardie di notte. Puoi stenderle, ma dentro non si entra: niente scale, niente ascensore. Perfino con un elicottero rubato, la polizia ti dà la caccia. Ci sei riuscito tu?",
+   "cenas": [
+    {
+     "de": "Nessuno ha capito",
+     "cena": "20261121-222939-092"
+    },
+    {
+     "de": "Sembra un dirigibile",
+     "cena": "20261120-212326-043"
+    },
+    {
+     "de": "Lo vedi da chilometri",
+     "cena": "20261121-222939-113"
+    },
+    {
+     "de": "su un'isola vicino all'acqua",
+     "cena": "20261121-222939-090"
+    },
+    {
+     "de": "con due guardie di notte",
+     "cena": "20261122-230202-080"
+    },
+    {
+     "de": "Puoi stenderle",
+     "cena": "20261123-000618-066"
+    },
+    {
+     "de": "ma dentro non si entra",
+     "cena": "20261122-230202-061"
+    },
+    {
+     "de": "niente scale, niente ascensore",
+     "cena": "20261123-000618-069"
+    },
+    {
+     "de": "Perfino con un elicottero rubato",
+     "cena": "20261120-212326-047"
+    },
+    {
+     "de": "la polizia ti dà la caccia",
+     "cena": "20261120-212326-065"
+    },
+    {
+     "de": "Ci sei riuscito tu",
+     "cena": "20261121-222939-115"
+    }
+   ],
+   "titulo_yt": "GTA 6: il PALLONE SPIA misterioso delle Keys 🎈 #Shorts",
+   "descricao": "Il pallone gigante nelle Keys di GTA 6: nessuno riesce a entrare. Fonte: Kotaku.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Ci sei riuscito tu? 🎈 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://kotaku.com/what-the-hell-gta-6-why-wont-you-let-me-steal-the-giant-balloon-2001001945"
+  },
+  {
+   "id": "c3",
+   "hora": "14:30",
+   "curiosita": true,
+   "tag": "Trucco",
+   "titulo": "Trova gli eventi con L3 e R3",
+   "gancho": "TROVA GLI EVENTI CON *L3+R3*",
+   "texto": "Fermati: gli eventi in GTA 6 non compaiono sulla mappa! Ma c'è un trucco. Premi insieme le due levette, L3 e R3, e il gioco ti mostra la direzione dei rumori vicini. Seguili, e puoi trovare incontri casuali o missioni secondarie. Pochi lo sanno, ed è utilissimo quando esplori Leonida in moto o in macchina. Tu lo sapevi già?",
+   "cenas": [
+    {
+     "de": "Fermati gli eventi in GTA",
+     "cena": "20261122-230202-201"
+    },
+    {
+     "de": "compaiono sulla mappa",
+     "cena": "20261122-230202-226"
+    },
+    {
+     "de": "Ma c'è un trucco",
+     "cena": "20261122-230202-205"
+    },
+    {
+     "de": "Premi insieme le due levette",
+     "cena": "20261122-230202-212"
+    },
+    {
+     "de": "e il gioco ti mostra",
+     "cena": "20261122-230202-213"
+    },
+    {
+     "de": "dei rumori vicini",
+     "cena": "20261122-230202-214"
+    },
+    {
+     "de": "Seguili e puoi trovare incontri casuali",
+     "cena": "20261122-230202-219"
+    },
+    {
+     "de": "o missioni secondarie",
+     "cena": "20261122-230202-223"
+    },
+    {
+     "de": "Pochi lo sanno",
+     "cena": "20261122-230202-224"
+    },
+    {
+     "de": "quando esplori Leonida in moto",
+     "cena": "20261122-230202-051"
+    },
+    {
+     "de": "Tu lo sapevi già",
+     "cena": "20261122-230202-056"
+    }
+   ],
+   "titulo_yt": "GTA 6: il trucco per trovare gli EVENTI nascosti 🎧 #Shorts",
+   "descricao": "Premi L3 e R3 insieme per sentire la direzione dei rumori vicini in GTA 6. Fonte: Inven Global.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Tu lo sapevi? 🎧 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://www.invenglobal.com/articles/28810/13-beginner-tips-for-gta-6-i-wish-i-knew-from-the-start"
+  },
+  {
+   "id": "c4",
+   "hora": "17:00",
+   "curiosita": true,
+   "tag": "Segreto",
+   "titulo": "La caccia allo Skunk Ape",
+   "gancho": "LA CACCIA ALLO *SKUNK APE*",
+   "texto": "Nessuno ti dice che nella palude di Grassrivers c'è qualcuno che ti osserva! È la caccia allo Skunk Ape, il Bigfoot della Florida, chiesta da Kirk, un complottista. Il mostro cammina tra gli alberi. Il compito è trovare nove effigie umane che lascia in giro. Con tre, Kirk trova il suo nido. Un giocatore ne ha trovate solo due, dopo ore. Ci provi?",
+   "cenas": [
+    {
+     "de": "Nessuno ti dice che",
+     "cena": "20261123-091830-042"
+    },
+    {
+     "de": "nella palude di Grassrivers",
+     "cena": "20261123-091830-043"
+    },
+    {
+     "de": "c'è qualcuno che ti osserva",
+     "cena": "20261123-091830-044"
+    },
+    {
+     "de": "È la caccia allo Skunk Ape",
+     "cena": "20261123-091830-046"
+    },
+    {
+     "de": "il Bigfoot della Florida",
+     "cena": "20261123-000618-076"
+    },
+    {
+     "de": "chiesta da Kirk",
+     "cena": "20261123-000618-078"
+    },
+    {
+     "de": "Il mostro cammina tra gli alberi",
+     "cena": "20261123-091830-048"
+    },
+    {
+     "de": "trovare nove effigie umane",
+     "cena": "20261123-091830-049"
+    },
+    {
+     "de": "Con tre Kirk trova il suo nido",
+     "cena": "20261123-000618-079"
+    },
+    {
+     "de": "Un giocatore ne ha trovate",
+     "cena": "20261123-091830-050"
+    },
+    {
+     "de": "Ci provi",
+     "cena": "20261123-000618-075"
+    }
+   ],
+   "titulo_yt": "GTA 6: la caccia allo SKUNK APE nella palude 🦍 #Shorts",
+   "descricao": "La caccia allo Skunk Ape a Grassrivers: nove effigie da trovare. Fonte: Kotaku.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Ci provi? 🦍 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://kotaku.com/forget-crime-i-just-spent-hours-lost-in-the-swamp-pursuing-gta-6s-wacky-conspiracy-theories-2001001895"
+  },
+  {
+   "id": "c5",
+   "hora": "19:30",
+   "curiosita": true,
+   "tag": "Trucco",
+   "titulo": "Il partner in fuga",
+   "gancho": "L'ERRORE DA NON FARE IN *FUGA*",
+   "texto": "L'errore che fanno tutti: guidare da soli quando sei inseguito! In GTA 6 tieni premuto destra sulla croce direzionale. Puoi chiedere al partner di distrarre la polizia, di prendere il volante, oppure di vendere la refurtiva. Attenzione: la vendita del partner paga un po' meno. Ma ti fa risparmiare tempo. Tu lo usi già?",
+   "cenas": [
+    {
+     "de": "L'errore che fanno tutti",
+     "cena": "20261123-000618-060"
+    },
+    {
+     "de": "guidare da soli quando sei inseguito",
+     "cena": "20261123-091830-072"
+    },
+    {
+     "de": "In GTA 6 tieni premuto destra",
+     "cena": "20261123-091830-062"
+    },
+    {
+     "de": "sulla croce direzionale",
+     "cena": "20261123-091830-063"
+    },
+    {
+     "de": "Puoi chiedere al partner di distrarre",
+     "cena": "20261120-212326-064"
+    },
+    {
+     "de": "la polizia",
+     "cena": "20261120-212326-069"
+    },
+    {
+     "de": "di prendere il volante",
+     "cena": "20261123-091830-071"
+    },
+    {
+     "de": "oppure di vendere la refurtiva",
+     "cena": "20261120-212326-076"
+    },
+    {
+     "de": "Attenzione la vendita del partner paga",
+     "cena": "20261120-212326-078"
+    },
+    {
+     "de": "Ma ti fa risparmiare tempo",
+     "cena": "20261123-091830-074"
+    },
+    {
+     "de": "Tu lo usi già",
+     "cena": "20261123-091830-076"
+    }
+   ],
+   "titulo_yt": "GTA 6: l'ERRORE da non fare quando la polizia ti insegue 🚔 #Shorts",
+   "descricao": "Tieni premuto destra sulla croce direzionale per usare il partner in GTA 6. Fonte: Inven Global.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Tu lo usi già? 🚔 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://www.invenglobal.com/articles/28810/13-beginner-tips-for-gta-6-i-wish-i-knew-from-the-start"
+  },
+  {
+   "id": "c6",
+   "hora": "22:00",
+   "curiosita": true,
+   "tag": "Curiosità",
+   "titulo": "Gli spaghetti che non puoi mangiare",
+   "gancho": "NON PUOI MANGIARE GLI *SPAGHETTI*",
+   "texto": "Non cercare di mangiare gli spaghetti in GTA 6: non puoi sederti a tavola! Mangi hamburger, tacos, croissant e panini, e vedi i morsi sparire. Ma niente piatti da ristorante. I locali eleganti sono chiusi, e i menu ripetono sempre gli stessi cibi. Anche in casa, negli armadietti trovi solo pane e cereali. Strano, no? Tu cosa mangi di solito nel gioco?",
+   "cenas": [
+    {
+     "de": "Non cercare di mangiare gli spaghetti",
+     "cena": "20261123-000618-065"
+    },
+    {
+     "de": "non puoi sederti a tavola",
+     "cena": "20261122-230202-071"
+    },
+    {
+     "de": "Mangi hamburger tacos",
+     "cena": "20261123-091830-067"
+    },
+    {
+     "de": "croissant e panini",
+     "cena": "20261123-091830-069"
+    },
+    {
+     "de": "e vedi i morsi sparire",
+     "cena": "20261122-230202-073"
+    },
+    {
+     "de": "Ma niente piatti da ristorante",
+     "cena": "20261123-000618-064"
+    },
+    {
+     "de": "I locali eleganti sono chiusi",
+     "cena": "20261123-000618-063"
+    },
+    {
+     "de": "e i menu ripetono sempre",
+     "cena": "20261123-091830-068"
+    },
+    {
+     "de": "Anche in casa negli armadietti",
+     "cena": "20261122-230202-072"
+    },
+    {
+     "de": "trovi solo pane e cereali",
+     "cena": "20261122-230202-074"
+    },
+    {
+     "de": "Tu cosa mangi di solito",
+     "cena": "20261120-212326-075"
+    }
+   ],
+   "titulo_yt": "GTA 6: perché NON puoi mangiare gli spaghetti 🍝 #Shorts",
+   "descricao": "In GTA 6 mangi cibo da strada ma non puoi sederti a tavola. Fonte: Kotaku.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Tu cosa mangi? 🍝 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://kotaku.com/gta-6-is-a-tragedy-because-you-cannot-sit-down-and-eat-spaghetti-2001000633"
+  }
+ ]
+}
