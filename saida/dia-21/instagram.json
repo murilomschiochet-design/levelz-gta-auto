@@ -3,13 +3,15 @@
   "container": "18111365531299772",
   "status": "FINISHED",
   "publicar": "2026-12-01T10:05:00+01:00",
-  "publicado": null
+  "publicado": "2026-12-01T10:10+01:00",
+  "media_id": "18150010219595065"
  },
  "c1": {
   "container": "18111365555299772",
   "status": "FINISHED",
   "publicar": "2026-12-01T10:00:00+01:00",
-  "publicado": null
+  "publicado": "2026-12-01T10:10+01:00",
+  "media_id": "18123299399060215"
  },
  "c2": {
   "container": "18111365696299772",

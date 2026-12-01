@@ -52,12 +52,14 @@
   "container": "18111203201299772",
   "status": "FINISHED",
   "publicar": "2026-11-30T22:05:00+01:00",
-  "publicado": null
+  "publicado": null,
+  "erro": "Instagram 400: {\"error\":{\"message\":\"Timeout\",\"code\":-2,\"type\":\"OAuthException\",\"error_subcode\":2207020,\"is_transient\":false,\"error_user_msg\":\"A mídia que você está tentando acessar expirou. Tente carregar novamente.\",\"error_user_title\":\"Mídia expirada\",\"fbtrace_id\":\"AiYpmzgjzYZCXLav246wLBC\"}}"
  },
  "c6": {
   "container": "18111203222299772",
   "status": "FINISHED",
   "publicar": "2026-11-30T22:00:00+01:00",
-  "publicado": null
+  "publicado": null,
+  "erro": "Instagram 400: {\"error\":{\"message\":\"Timeout\",\"code\":-2,\"type\":\"OAuthException\",\"error_subcode\":2207020,\"is_transient\":false,\"error_user_msg\":\"A mídia que você está tentando acessar expirou. Tente carregar novamente.\",\"error_user_title\":\"Mídia expirada\",\"fbtrace_id\":\"AQ-1Z4yKH6oLteBwSiY-m7b\"}}"
  }
 }
