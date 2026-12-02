@@ -17,42 +17,49 @@
   "container": "18111365696299772",
   "status": "FINISHED",
   "publicar": "2026-12-01T12:00:00+01:00",
-  "publicado": null
+  "publicado": null,
+  "erro": "Instagram 400: {\"error\":{\"message\":\"Timeout\",\"code\":-2,\"type\":\"OAuthException\",\"error_subcode\":2207020,\"is_transient\":false,\"error_user_msg\":\"A mídia que você está tentando acessar expirou. Tente carregar novamente.\",\"error_user_title\":\"Mídia expirada\",\"fbtrace_id\":\"AE92UMyAeATjRauERN8cOn-\"}}"
  },
  "c3": {
   "container": "18111365720299772",
   "status": "FINISHED",
   "publicar": "2026-12-01T14:30:00+01:00",
-  "publicado": null
+  "publicado": null,
+  "erro": "Instagram 400: {\"error\":{\"message\":\"Timeout\",\"code\":-2,\"type\":\"OAuthException\",\"error_subcode\":2207020,\"is_transient\":false,\"error_user_msg\":\"A mídia que você está tentando acessar expirou. Tente carregar novamente.\",\"error_user_title\":\"Mídia expirada\",\"fbtrace_id\":\"AZkw2iVTji15tpjBUQ8VxMS\"}}"
  },
  "story-c4": {
   "container": "18111365756299772",
   "status": "FINISHED",
   "publicar": "2026-12-01T17:05:00+01:00",
-  "publicado": null
+  "publicado": null,
+  "erro": "Instagram 400: {\"error\":{\"message\":\"Timeout\",\"code\":-2,\"type\":\"OAuthException\",\"error_subcode\":2207020,\"is_transient\":false,\"error_user_msg\":\"A mídia que você está tentando acessar expirou. Tente carregar novamente.\",\"error_user_title\":\"Mídia expirada\",\"fbtrace_id\":\"AaOaC3O5hQ4xbGtHtgzUcBw\"}}"
  },
  "c4": {
   "container": "18111365870299772",
   "status": "FINISHED",
   "publicar": "2026-12-01T17:00:00+01:00",
-  "publicado": null
+  "publicado": null,
+  "erro": "Instagram 400: {\"error\":{\"message\":\"Timeout\",\"code\":-2,\"type\":\"OAuthException\",\"error_subcode\":2207020,\"is_transient\":false,\"error_user_msg\":\"A mídia que você está tentando acessar expirou. Tente carregar novamente.\",\"error_user_title\":\"Mídia expirada\",\"fbtrace_id\":\"APFfX8Bk9QIE_a2iDmNkEvU\"}}"
  },
  "c5": {
   "container": "18111366083299772",
   "status": "FINISHED",
   "publicar": "2026-12-01T19:30:00+01:00",
-  "publicado": null
+  "publicado": null,
+  "erro": "Instagram 400: {\"error\":{\"message\":\"Timeout\",\"code\":-2,\"type\":\"OAuthException\",\"error_subcode\":2207020,\"is_transient\":false,\"error_user_msg\":\"A mídia que você está tentando acessar expirou. Tente carregar novamente.\",\"error_user_title\":\"Mídia expirada\",\"fbtrace_id\":\"ASdGypZYW2J_7tvcG8RZkwa\"}}"
  },
  "story-c6": {
   "container": "18111366851299772",
   "status": "FINISHED",
   "publicar": "2026-12-01T22:05:00+01:00",
-  "publicado": null
+  "publicado": null,
+  "erro": "Instagram 400: {\"error\":{\"message\":\"Timeout\",\"code\":-2,\"type\":\"OAuthException\",\"error_subcode\":2207020,\"is_transient\":false,\"error_user_msg\":\"A mídia que você está tentando acessar expirou. Tente carregar novamente.\",\"error_user_title\":\"Mídia expirada\",\"fbtrace_id\":\"A9-22UGGd_0tQqNeg2QvNAr\"}}"
  },
  "c6": {
   "container": "18111367340299772",
   "status": "FINISHED",
   "publicar": "2026-12-01T22:00:00+01:00",
-  "publicado": null
+  "publicado": null,
+  "erro": "Instagram 400: {\"error\":{\"message\":\"Timeout\",\"code\":-2,\"type\":\"OAuthException\",\"error_subcode\":2207020,\"is_transient\":false,\"error_user_msg\":\"A mídia que você está tentando acessar expirou. Tente carregar novamente.\",\"error_user_title\":\"Mídia expirada\",\"fbtrace_id\":\"APclbhRe4oefmL2tUxSQD5V\"}}"
  }
 }
