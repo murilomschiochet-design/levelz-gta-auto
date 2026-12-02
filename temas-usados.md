@@ -181,3 +181,10 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-01 | dia-21/c4 | Segreto | Caccia allo Skunk Ape a Grassrivers (nove effigie) | Kotaku
 2026-12-01 | dia-21/c5 | Trucco | Comandi del partner (destra sulla croce): distrarre, guidare, vendere | Inven Global
 2026-12-01 | dia-21/c6 | Curiosità | Non puoi sederti a mangiare spaghetti; cibo ripetuto | Kotaku
+
+2026-12-02 | dia-22/c1 | Trucco | La maschera va messa prima del colpo (CCTV/testimoni) | Beebom / allthings.how
+2026-12-02 | dia-22/c2 | Segreto | Missione segreta all'inferno a Port Gellhorn (di notte) | GamingBible
+2026-12-02 | dia-22/c3 | Trucco | Non tornare nella zona calda con le prove addosso | Dexerto
+2026-12-02 | dia-22/c4 | Scoperta | Le icone sotto le stelle: prove indipendenti | IBTimes / Dexerto
+2026-12-02 | dia-22/c5 | Curiosità | Arrestato in rapina: perdi contanti, armi, borse, bottino | GTABase
+2026-12-02 | dia-22/c6 | Segreto | Codice 7304 e stanza chiusa a Evergreen Cabin (Manifest Canyon) | RockstarINTEL
