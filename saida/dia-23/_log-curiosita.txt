@@ -1,0 +1,12 @@
+ c1 10:00 SCAPPARE DA *SEI STELLE*: ORA SI PUÒ
+    ok: 20.4 s, 10 cenas
+ c2 12:00 NON RAPINARE I *BLINDATI* COSÌ
+    ok: 20.4 s, 11 cenas
+ c3 14:30 L'ERRORE NELLE RAPINE AI *NEGOZI*
+    ok: 19.0 s, 9 cenas
+ c4 17:00 NESSUNO TI DICE DELL'*UOVO* SULLA TORRE
+    ok: 19.8 s, 10 cenas
+ c5 19:30 FERMATI: SCAPPARE *NON BASTA*
+    ok: 18.3 s, 8 cenas
+ c6 22:00 NESSUNO TI DICE DI *DEXTER* IN GTA 6
+    ok: 18.5 s, 9 cenas
