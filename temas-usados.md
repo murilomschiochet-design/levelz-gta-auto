@@ -188,3 +188,10 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-02 | dia-22/c4 | Scoperta | Le icone sotto le stelle: prove indipendenti | IBTimes / Dexerto
 2026-12-02 | dia-22/c5 | Curiosità | Arrestato in rapina: perdi contanti, armi, borse, bottino | GTABase
 2026-12-02 | dia-22/c6 | Segreto | Codice 7304 e stanza chiusa a Evergreen Cabin (Manifest Canyon) | RockstarINTEL
+
+2026-12-03 | dia-23/c1 | Scoperta | Fuga dalle sei stelle col portale di Vice City | Dexerto
+2026-12-03 | dia-23/c2 | Trucco | Furgoni blindati di Vice City: gomme, esplosivi, quattro stelle | Insider Gaming
+2026-12-03 | dia-23/c3 | Trucco | Rapina al negozio: auto di scorta, travestimento, telecamere cloud | GamesFuze
+2026-12-03 | dia-23/c4 | Segreto | L'uovo lanciato dalla torre di comunicazione | IBTimes
+2026-12-03 | dia-23/c5 | Trucco | Dove cambiare auto, vestiti, taglio per perdere la polizia | Dexerto
+2026-12-03 | dia-23/c6 | Segreto | Appartamento di Dexter ai Trinity Apartments | Dexerto
