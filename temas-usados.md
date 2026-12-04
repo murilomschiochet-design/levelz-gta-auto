@@ -195,3 +195,9 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-03 | dia-23/c4 | Segreto | L'uovo lanciato dalla torre di comunicazione | IBTimes
 2026-12-03 | dia-23/c5 | Trucco | Dove cambiare auto, vestiti, taglio per perdere la polizia | Dexerto
 2026-12-03 | dia-23/c6 | Segreto | Appartamento di Dexter ai Trinity Apartments | Dexerto
+2026-12-04 | dia-24/c1 | Scoperta | Rapina al negozio con bottiglie di birra (clip virale) | Beebom
+2026-12-04 | dia-24/c2 | Trucco | Tracker avanzato delle supercar: se rallenti suona, pochi secondi | Jalopnik
+2026-12-04 | dia-24/c3 | Trucco | Errori col bancomat: solo all'aperto, verricello, jammer anti-inchiostro | GamesFuze
+2026-12-04 | dia-24/c4 | Segreto | Enigma di Vice City risolto da Memeio (sottostazioni elettriche) | VGC
+2026-12-04 | dia-24/c5 | Segreto | Arresto a Capri: cella, bagagliaio con fucile unico | VGC
+2026-12-04 | dia-24/c6 | Curiosità | Bottino non è denaro: ricettatore, contante vs banca | Gfinity Esports
