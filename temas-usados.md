@@ -201,3 +201,43 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-04 | dia-24/c4 | Segreto | Enigma di Vice City risolto da Memeio (sottostazioni elettriche) | VGC
 2026-12-04 | dia-24/c5 | Segreto | Arresto a Capri: cella, bagagliaio con fucile unico | VGC
 2026-12-04 | dia-24/c6 | Curiosità | Bottino non è denaro: ricettatore, contante vs banca | Gfinity Esports
+2026-12-06 | tt-06/c1 | Trucco | Scappa prima della polizia (TikTok) | GTABase
+2026-12-06 | tt-06/c2 | Trucco | I clienti chiamano la polizia (TikTok) | AltChar
+2026-12-06 | tt-06/c3 | Segreto | Killer Karen (TikTok) | Playday
+2026-12-06 | tt-06/c4 | Trucco | La polizia non è sulla minimappa (TikTok) | GTABase
+2026-12-06 | tt-06/c5 | Trucco | Esplosivo o combinazione (TikTok) | Games.gg
+2026-12-06 | tt-06/c6 | Segreto | La voce della torre (TikTok) | GTA Side
+2026-12-06 | tt-06/c7 | Segreto | La maschera del lottatore (TikTok) | GTA Side
+2026-12-06 | tt-06/c8 | Segreto | La balena che esplode (TikTok) | GTA Side
+2026-12-07 | tt-07/c1 | Trucco | Il benzinaio col fucile (TikTok) | Games.gg
+2026-12-07 | tt-07/c2 | Trucco | Nasconditi in auto (TikTok) | GTABase
+2026-12-07 | tt-07/c3 | Segreto | I turisti scomparsi (TikTok) | GTA Side
+2026-12-07 | tt-07/c4 | Trucco | Mira alle ginocchia (TikTok) | AltChar
+2026-12-07 | tt-07/c5 | Trucco | Due caveau di fila (TikTok) | TweakTown
+2026-12-07 | tt-07/c6 | Segreto | Il bunker delle Frampton (TikTok) | GTA Side
+2026-12-07 | tt-07/c7 | Segreto | L'uomo immortale (TikTok) | GTA Side
+2026-12-07 | tt-07/c8 | Segreto | L'auto posseduta (TikTok) | GTA Side
+2026-12-08 | tt-08/c1 | Trucco | Il sangue sui vestiti (TikTok) | GTABase
+2026-12-08 | tt-08/c2 | Trucco | Allarme e registrazioni (TikTok) | AltChar
+2026-12-08 | tt-08/c3 | Segreto | Il Kraken (TikTok) | GTA Side
+2026-12-08 | tt-08/c4 | Segreto | Il motel di Scarface (TikTok) | GTA Side
+2026-12-08 | tt-08/c5 | Segreto | SOS Island (TikTok) | GTA Side
+2026-12-08 | tt-08/c6 | Trucco | Vendere l'auto col tracker (TikTok) | GTABase
+2026-12-08 | tt-08/c7 | Segreto | Il container dei funghi (TikTok) | GTA Side
+2026-12-08 | tt-08/c8 | Segreto | Il Gliding Man (TikTok) | GTA Side
+2026-12-09 | tt-09/c1 | Trucco | L'arma che ti tradisce (TikTok) | GTABase
+2026-12-09 | tt-09/c2 | Trucco | Salva prima della rapina (TikTok) | AltChar
+2026-12-09 | tt-09/c3 | Segreto | La grotta di Selkie Hole (TikTok) | GTA Side
+2026-12-09 | tt-09/c4 | Segreto | Lo yacht Undaunted (TikTok) | GTA Side
+2026-12-09 | tt-09/c5 | Segreto | L'NPC invincibile (TikTok) | GamingBible
+2026-12-09 | tt-09/c6 | Trucco | I cani della polizia (TikTok) | GTABase
+2026-12-09 | tt-09/c7 | Segreto | L'auto abbandonata nel bosco (TikTok) | GamingBible
+2026-12-09 | tt-09/c8 | Segreto | Il serpente nel bagagliaio (TikTok) | GTA Side
+2026-12-10 | tt-10/c1 | Trucco | Fai scappare l'elicottero (TikTok) | GTABase
+2026-12-10 | tt-10/c2 | Trucco | Puoi rapinare quasi tutto (TikTok) | GTABase
+2026-12-10 | tt-10/c3 | Segreto | Oltre la mappa (TikTok) | GTA Side
+2026-12-10 | tt-10/c4 | Trucco | Il menu Rapine (TikTok) | GTABase
+2026-12-10 | tt-10/c5 | Segreto | L'uomo che torna nel fuoco (TikTok) | GTA Side
+2026-12-10 | tt-10/c6 | Trucco | Senza soldi la storia si ferma (TikTok) | GTABase
+2026-12-10 | tt-10/c7 | Segreto | Il libro di Red Dead (TikTok) | The Loadout
+2026-12-10 | tt-10/c8 | Segreto | Il cartello di Carcer City (TikTok) | GTA Side
