@@ -3,25 +3,25 @@
   "container": "18112027802299772",
   "status": "FINISHED",
   "publicar": "2026-12-05T10:05:00+01:00",
-  "publicado": null
+  "publicado": "2026-12-05T17:01+01:00"
  },
  "c1": {
   "container": "18112028150299772",
   "status": "FINISHED",
   "publicar": "2026-12-05T10:00:00+01:00",
-  "publicado": null
+  "publicado": "2026-12-05T17:01+01:00"
  },
  "c2": {
   "container": "18112028225299772",
   "status": "FINISHED",
   "publicar": "2026-12-05T12:00:00+01:00",
-  "publicado": null
+  "publicado": "2026-12-05T17:01+01:00"
  },
  "c3": {
   "container": "18112028243299772",
   "status": "FINISHED",
   "publicar": "2026-12-05T14:30:00+01:00",
-  "publicado": null
+  "publicado": "2026-12-05T17:01+01:00"
  },
  "story-c4": {
   "container": "18112028270299772",
@@ -33,7 +33,7 @@
   "container": "18112028276299772",
   "status": "FINISHED",
   "publicar": "2026-12-05T17:00:00+01:00",
-  "publicado": null
+  "publicado": "2026-12-05T17:01+01:00"
  },
  "c5": {
   "container": "18112028291299772",
