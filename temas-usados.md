@@ -241,3 +241,10 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-10 | tt-10/c6 | Trucco | Senza soldi la storia si ferma (TikTok) | GTABase
 2026-12-10 | tt-10/c7 | Segreto | Il libro di Red Dead (TikTok) | The Loadout
 2026-12-10 | tt-10/c8 | Segreto | Il cartello di Carcer City (TikTok) | GTA Side
+
+2026-12-05 | dia-25/c1 | Trucco | Stelle vuote, lampeggianti e piene (Suspect Unknown / Visual Lost) | GTABase
+2026-12-05 | dia-25/c2 | Trucco | Boschi e vicoli per nascondersi dall'elicottero | GamesFuze
+2026-12-05 | dia-25/c3 | Trucco | Sparare all'elicottero lo fa ritirare; uccidere agenti = risposta aggressiva | GTABase
+2026-12-05 | dia-25/c4 | Trucco | Non rapinare sempre lo stesso negozio: bottino ridotto | Gfinity Esports
+2026-12-05 | dia-25/c5 | Scoperta | Tartarughe Ninja al lago Tallaloko al tramonto | The Loadout
+2026-12-05 | dia-25/c6 | Segreto | Blocco di Super Mario a Lennox con cappelli | The Loadout

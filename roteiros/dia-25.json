@@ -1,0 +1,331 @@
+{
+ "dia": 25,
+ "data": "2026-12-05",
+ "formato": "curiosita",
+ "shorts": [
+  {
+   "id": "c1",
+   "hora": "10:00",
+   "curiosita": true,
+   "tag": "Trucco",
+   "titulo": "Le stelle vuote",
+   "gancho": "ATTENZIONE: STELLE *VUOTE* NELLA POLIZIA",
+   "texto": "Attenzione: non scappare a caso quando le stelle sono vuote! In GTA 6 una stella vuota significa che il crimine è stato segnalato, ma la polizia non sa ancora chi sei. Se la stella lampeggia, ti hanno perso di vista, ma ti stanno ancora cercando. Solo la stella piena vuol dire che ti vedono. Quindi non correre nel panico: nasconditi e cambia mezzo. Tu sapevi la differenza?",
+   "cenas": [
+    {
+     "de": "Attenzione: non scappare",
+     "cena": "20261122-230202-388"
+    },
+    {
+     "de": "In GTA 6",
+     "cena": "20261122-230202-393"
+    },
+    {
+     "de": "ma la polizia",
+     "cena": "20261122-230202-376"
+    },
+    {
+     "de": "Se la stella",
+     "cena": "20261122-230202-370"
+    },
+    {
+     "de": "ma ti stanno",
+     "cena": "20261122-230202-399"
+    },
+    {
+     "de": "Solo la stella",
+     "cena": "20261122-230202-397"
+    },
+    {
+     "de": "Quindi non correre",
+     "cena": "20261122-230202-396"
+    },
+    {
+     "de": "Tu sapevi la",
+     "cena": "20261122-230202-378"
+    }
+   ],
+   "titulo_yt": "GTA 6: l'errore da NON fare con le stelle vuote 🚨 #Shorts",
+   "descricao": "Cosa significano stelle vuote e lampeggianti in GTA 6. Fonte: GTABase.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Tu sapevi la differenza tra le stelle? 🚨 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"
+  },
+  {
+   "id": "c2",
+   "hora": "12:00",
+   "curiosita": true,
+   "tag": "Trucco",
+   "titulo": "Nasconditi nel bosco",
+   "gancho": "NON FUGGIRE IN *CAMPO APERTO*",
+   "texto": "Fermati: non scappare mai in campo aperto con la polizia! Secondo una nuova guida, nei boschi fitti l'elicottero fatica a vederti. Abbandona l'auto e continua a piedi tra gli alberi. Anche i vicoli stretti con tratti coperti spezzano la visuale, ma funzionano meglio con poche stelle e senza elicottero sopra di te. Attenzione però: rompere la visuale non chiude l'inseguimento. La polizia continua a cercarti. Tu dove ti nasconderesti?",
+   "cenas": [
+    {
+     "de": "Fermati: non scappare",
+     "cena": "20261121-222939-021"
+    },
+    {
+     "de": "Secondo una nuova",
+     "cena": "20261121-222939-018"
+    },
+    {
+     "de": "Abbandona l'auto e",
+     "cena": "20261121-222939-022"
+    },
+    {
+     "de": "Anche i vicoli",
+     "cena": "20261122-230202-052"
+    },
+    {
+     "de": "ma funzionano meglio",
+     "cena": "20261122-230202-053"
+    },
+    {
+     "de": "e senza elicottero",
+     "cena": "20261122-230202-054"
+    },
+    {
+     "de": "Attenzione però: rompere",
+     "cena": "20261121-222939-035"
+    },
+    {
+     "de": "La polizia continua",
+     "cena": "20261121-222939-036"
+    }
+   ],
+   "titulo_yt": "GTA 6: il trucco del BOSCO per seminare l'elicottero 🚁 #Shorts",
+   "descricao": "Dove nascondersi dalla polizia in GTA 6: boschi, vicoli e parcheggi. Fonte: GamesFuze.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Dove ti nasconderesti? 🚁 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://gamesfuze.com/guides/gta-6-best-places-to-hide-from-police-after-robberies/"
+  },
+  {
+   "id": "c3",
+   "hora": "14:30",
+   "curiosita": true,
+   "tag": "Trucco",
+   "titulo": "L'elicottero si ritira",
+   "gancho": "SPARA ALL'*ELICOTTERO*: ECCO COSA SUCCEDE",
+   "texto": "Non fare l'errore di ignorare l'elicottero della polizia! Secondo una guida di GTABase, se spari all'elicottero, quello si ritira e ti lascia respirare. Sparare alle gomme delle volanti, invece, rallenta l'inseguimento a terra. Ma attenzione: uccidere gli agenti rende la risposta molto più aggressiva e ti spinge verso il profilo violento. Hai mai provato ad abbattere un elicottero?",
+   "cenas": [
+    {
+     "de": "Non fare l'errore",
+     "cena": "20261123-000618-116"
+    },
+    {
+     "de": "Secondo una guida",
+     "cena": "20261123-000618-108"
+    },
+    {
+     "de": "quello si ritira",
+     "cena": "20261123-000618-117"
+    },
+    {
+     "de": "Sparare alle gomme",
+     "cena": "20261123-000618-109"
+    },
+    {
+     "de": "rallenta l'inseguimento a",
+     "cena": "20261123-000618-119"
+    },
+    {
+     "de": "Ma attenzione: uccidere",
+     "cena": "20261123-000618-096"
+    },
+    {
+     "de": "e ti spinge",
+     "cena": "20261123-000618-120"
+    },
+    {
+     "de": "Hai mai provato",
+     "cena": "20261123-000618-115"
+    }
+   ],
+   "titulo_yt": "GTA 6: spara all'ELICOTTERO e la polizia si ritira? 🚁 #Shorts",
+   "descricao": "Cosa succede se spari all'elicottero della polizia in GTA 6. Fonte: GTABase.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Tu hai provato? 🚁 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"
+  },
+  {
+   "id": "c4",
+   "hora": "17:00",
+   "curiosita": true,
+   "tag": "Trucco",
+   "titulo": "Stesso negozio, poco bottino",
+   "gancho": "NON RAPINARE SEMPRE LO *STESSO* NEGOZIO",
+   "texto": "Attenzione: non rapinare sempre lo stesso negozio in GTA 6! Secondo la guida di Gfinity, se lo rapini di continuo prima che si riempia di nuovo, il bottino può diventare molto più piccolo. Meglio cambiare bersaglio: minimarket, liquori, ristoranti. Punta le armi sul cassiere e lui apre la cassa. E guarda sempre le telecamere, la polizia traccia faccia, vestiti e auto. Tu quanti negozi hai rapinato?",
+   "cenas": [
+    {
+     "de": "Attenzione: non rapinare",
+     "cena": "20261121-222939-009"
+    },
+    {
+     "de": "Secondo la guida",
+     "cena": "20261121-222939-010"
+    },
+    {
+     "de": "prima che si",
+     "cena": "20261121-222939-011"
+    },
+    {
+     "de": "il bottino può",
+     "cena": "20261121-222939-012"
+    },
+    {
+     "de": "Meglio cambiare bersaglio:",
+     "cena": "20261121-222939-013"
+    },
+    {
+     "de": "Punta le armi",
+     "cena": "20261121-222939-008"
+    },
+    {
+     "de": "E guarda sempre",
+     "cena": "20261121-222939-014"
+    },
+    {
+     "de": "la polizia traccia",
+     "cena": "20261121-222939-004"
+    }
+   ],
+   "titulo_yt": "GTA 6: l'errore da NON fare quando rapini i negozi 🛒 #Shorts",
+   "descricao": "Perché non conviene rapinare sempre lo stesso negozio in GTA 6. Fonte: Gfinity Esports.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Quanti negozi hai rapinato? 🛒 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://www.gfinityesports.com/article/gta-6-robbery-guide-how-to-rob-stores-banks-and-npcs"
+  },
+  {
+   "id": "c5",
+   "hora": "19:30",
+   "curiosita": true,
+   "tag": "Scoperta",
+   "titulo": "Tartarughe Ninja",
+   "gancho": "NESSUNO HA VISTO LE *TARTARUGHE NINJA*?",
+   "texto": "Nessuno ti dice che in GTA 6 ci sono le Tartarughe Ninja! I giocatori le hanno trovate vicino al lago Tallaloko, nella contea di Lummox. Sono quattro, con Splinter e una pizza, ma compaiono solo al tramonto. Quindi non cercarle di giorno: porta l'auto al lago quando il cielo diventa arancione e guarda bene tra gli alberi. Le hai mai viste?",
+   "cenas": [
+    {
+     "de": "Nessuno ti dice",
+     "cena": "20261122-230202-365"
+    },
+    {
+     "de": "I giocatori le",
+     "cena": "20261122-230202-366"
+    },
+    {
+     "de": "nella contea di",
+     "cena": "20261122-230202-368"
+    },
+    {
+     "de": "Sono quattro, con",
+     "cena": "20261122-230202-371"
+    },
+    {
+     "de": "ma compaiono solo",
+     "cena": "20261122-230202-375"
+    },
+    {
+     "de": "Quindi non cercarle",
+     "cena": "20261122-230202-382"
+    },
+    {
+     "de": "porta l'auto al",
+     "cena": "20261122-230202-362"
+    },
+    {
+     "de": "e guarda bene",
+     "cena": "20261122-230202-361"
+    }
+   ],
+   "titulo_yt": "GTA 6: le TARTARUGHE NINJA nascoste al lago 🐢 #Shorts",
+   "descricao": "Le Tartarughe Ninja segrete vicino al lago Tallaloko in GTA 6. Fonte: The Loadout.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Le hai mai viste? 🐢 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+  },
+  {
+   "id": "c6",
+   "hora": "22:00",
+   "curiosita": true,
+   "tag": "Segreto",
+   "titulo": "Blocco di Super Mario",
+   "gancho": "IL BLOCCO DI *SUPER MARIO* IN GTA 6",
+   "texto": "Nessuno ha capito perché c'è un blocco di Super Mario in GTA 6! Si trova nella contea di Lennox, e puoi colpirlo davvero. Dentro ci sono dei cappelli per Jason e per Lucia. Rockstar l'ha nascosto come un piccolo omaggio ai videogiochi, senza nessuna indicazione sulla mappa. Quindi esplora bene le strade di campagna. Tu l'hai già colpito?",
+   "cenas": [
+    {
+     "de": "Nessuno ha capito",
+     "cena": "20261122-230202-041"
+    },
+    {
+     "de": "Si trova nella",
+     "cena": "20261122-230202-042"
+    },
+    {
+     "de": "e puoi colpirlo",
+     "cena": "20261122-230202-043"
+    },
+    {
+     "de": "Dentro ci sono",
+     "cena": "20261121-222939-037"
+    },
+    {
+     "de": "per Jason e",
+     "cena": "20261121-222939-038"
+    },
+    {
+     "de": "Rockstar l'ha nascosto",
+     "cena": "20261121-222939-039"
+    },
+    {
+     "de": "senza nessuna indicazione",
+     "cena": "20261121-222939-025"
+    },
+    {
+     "de": "Quindi esplora bene",
+     "cena": "20261121-222939-040"
+    }
+   ],
+   "titulo_yt": "GTA 6: il BLOCCO di Super Mario nascosto 🍄 #Shorts",
+   "descricao": "Un blocco di Super Mario con cappelli nascosto a Lennox in GTA 6. Fonte: The Loadout.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "L'hai già colpito? 🍄 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+  }
+ ]
+}
