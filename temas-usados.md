@@ -248,3 +248,9 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-05 | dia-25/c4 | Trucco | Non rapinare sempre lo stesso negozio: bottino ridotto | Gfinity Esports
 2026-12-05 | dia-25/c5 | Scoperta | Tartarughe Ninja al lago Tallaloko al tramonto | The Loadout
 2026-12-05 | dia-25/c6 | Segreto | Blocco di Super Mario a Lennox con cappelli | The Loadout
+2026-12-06 | dia-26/c1 | Trucco | Non rapinare di nuovo con la borsa piena: vendi e deposita prima | Games.gg
+2026-12-06 | dia-26/c2 | Scoperta | Ex rapinatore (20 anni di prigione) commenta le rapine di GTA 6 | Dexerto
+2026-12-06 | dia-26/c3 | Trucco | Icona della coppia: dividi Jason e Lucia per perdere la polizia | Beebom / KeenGamer
+2026-12-06 | dia-26/c4 | Trucco | Auto riconosciuta: abbandonala, Lucia le dà fuoco nell'anteprima Netflix | Beebom
+2026-12-06 | dia-26/c5 | Segreto | Uomo del garage a Belville convinto di essere in un videogioco | Dexerto
+2026-12-06 | dia-26/c6 | Segreto | Film di Michael, podcast con Wade, libro di Red Dead | The Loadout
