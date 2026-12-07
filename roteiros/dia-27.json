@@ -1,0 +1,331 @@
+{
+ "dia": 27,
+ "data": "2026-12-07",
+ "formato": "curiosita",
+ "shorts": [
+  {
+   "id": "c1",
+   "hora": "10:00",
+   "curiosita": true,
+   "tag": "Trucco",
+   "titulo": "Il caveau e le quattro stelle",
+   "gancho": "ATTENZIONE: DOPO IL *CAVEAU* SCATTANO 4 STELLE",
+   "texto": "Attenzione: non cercare l'auto di fuga dopo il colpo al caveau! Appena rapini, scattano subito quattro stelle. Prepara tutto prima. Lascia una seconda macchina in un parcheggio a più piani, con dei vestiti di ricambio. Poi fuggi, cambia auto e abiti, e perdi la polizia. Solo dopo vendi il bottino a Yasmani. Tu hai già provato un caveau?",
+   "cenas": [
+    {
+     "de": "Attenzione non cercare",
+     "cena": "20261123-000618-060"
+    },
+    {
+     "de": "Appena rapini",
+     "cena": "20261123-000618-059"
+    },
+    {
+     "de": "Prepara tutto prima",
+     "cena": "20261121-222939-004"
+    },
+    {
+     "de": "Lascia una seconda",
+     "cena": "20261122-230202-027"
+    },
+    {
+     "de": "con dei vestiti",
+     "cena": "20261122-230202-021"
+    },
+    {
+     "de": "Poi fuggi cambia",
+     "cena": "20261122-230202-033"
+    },
+    {
+     "de": "perdi la polizia",
+     "cena": "20261122-230202-034"
+    },
+    {
+     "de": "Solo dopo vendi",
+     "cena": "20261122-230202-022"
+    },
+    {
+     "de": "Tu hai già",
+     "cena": "20261122-230202-036"
+    }
+   ],
+   "titulo_yt": "GTA 6: l'errore da NON fare dopo il caveau 🏦 #Shorts",
+   "descricao": "Nelle rapine ai caveau scattano subito quattro stelle: prepara la fuga prima. Fonte: Games.gg.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Tu hai già provato un caveau? 😱 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-bank-heists-guide-vault-access-clean-getaways/"
+  },
+  {
+   "id": "c2",
+   "hora": "12:00",
+   "curiosita": true,
+   "tag": "Trucco",
+   "titulo": "Il bottino nell'auto",
+   "gancho": "NON LASCIARE IL *BOTTINO* NELL'AUTO",
+   "texto": "Non fare MAI questo errore: lasciare il bottino nell'auto. Se ti arrestano, la tua macchina finisce al deposito della polizia. E se muori, le borse che hai dentro sono perse. Anche i soldi in tasca spariscono, quindi depositali prima al bancomat. Però c'è un trucco: se scappi prima che scattino le manette, tieni soldi e armi. Tu quanto hai perso?",
+   "cenas": [
+    {
+     "de": "Non fare MAI",
+     "cena": "20261122-230202-026"
+    },
+    {
+     "de": "Se ti arrestano",
+     "cena": "20261123-000618-049"
+    },
+    {
+     "de": "la tua macchina",
+     "cena": "20261122-230202-024"
+    },
+    {
+     "de": "E se muori",
+     "cena": "20261123-000618-063"
+    },
+    {
+     "de": "Anche i soldi",
+     "cena": "20261121-222939-008"
+    },
+    {
+     "de": "depositali prima",
+     "cena": "20261121-222939-005"
+    },
+    {
+     "de": "Però c'è un",
+     "cena": "20261122-230202-028"
+    },
+    {
+     "de": "se scappi prima",
+     "cena": "20261122-230202-035"
+    },
+    {
+     "de": "Tu quanto hai",
+     "cena": "20261122-230202-040"
+    }
+   ],
+   "titulo_yt": "GTA 6: NON lasciare il bottino in macchina 🚨 #Shorts",
+   "descricao": "Cosa succede all'auto e alle borse se vieni arrestato o muori in GTA 6. Fonte: Games.gg.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Tu quanto hai perso? 😱 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://games.gg/grand-theft-auto-vi/guides/what-happens-when-you-die-or-get-arrested-in-gta-6/"
+  },
+  {
+   "id": "c3",
+   "hora": "14:30",
+   "curiosita": true,
+   "tag": "Curiosità",
+   "titulo": "Rubare auto non è più facile",
+   "gancho": "NON PUOI PIÙ RUBARE *OGNI AUTO*",
+   "texto": "Nessuno te lo dice: in GTA 6 non puoi più rubare ogni auto con un solo tasto. Rob Nelson di Rockstar ha spiegato a IGN che alcune auto restano chiuse. Per quelle vecchie basta lo Slim Jim. Per le auto di lusso serve il Key Cloner, che copia il segnale della chiave senza far suonare l'allarme. Prima scansiona l'auto con l'app Waink. Tu quale ruberesti?",
+   "cenas": [
+    {
+     "de": "Nessuno te lo",
+     "cena": "20261122-230202-023"
+    },
+    {
+     "de": "Rob Nelson di",
+     "cena": "20261122-230202-030"
+    },
+    {
+     "de": "Per quelle vecchie",
+     "cena": "20261122-230202-014"
+    },
+    {
+     "de": "Per le auto",
+     "cena": "20261123-091830-064"
+    },
+    {
+     "de": "Key Cloner",
+     "cena": "20261123-091830-065"
+    },
+    {
+     "de": "Prima scansiona",
+     "cena": "20261122-230202-017"
+    },
+    {
+     "de": "Tu quale ruberesti",
+     "cena": "20261123-091830-070"
+    }
+   ],
+   "titulo_yt": "GTA 6: nessuno ti dice come rubare le auto di lusso 🚗 #Shorts",
+   "descricao": "Niente più furto con un tasto: Slim Jim e Key Cloner. Fonte: Notebookcheck (da IGN).",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Quale auto ruberesti? 🚗 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://www.notebookcheck.net/Rockstar-is-ending-one-button-car-theft-in-GTA-6.1381985.0.html"
+  },
+  {
+   "id": "c4",
+   "hora": "17:00",
+   "curiosita": true,
+   "tag": "Trucco",
+   "titulo": "Errori nelle rapine in banca",
+   "gancho": "L'ERRORE CHE FANNO TUTTI IN *BANCA*",
+   "texto": "Attenzione: non entrare in banca con il fucile in mano! I guardiani vanno subito in allerta. Meglio una pistola nascosta. Un altro errore: far saltare le casseforti con l'esplosivo, se puoi trovare il codice, perché rovina il contenuto. E non credere che rompere una telecamera cancelli le riprese: quelle nel cloud restano. Tu come entri nelle banche?",
+   "cenas": [
+    {
+     "de": "Attenzione non entrare",
+     "cena": "20261121-222939-011"
+    },
+    {
+     "de": "I guardiani vanno",
+     "cena": "20261121-222939-010"
+    },
+    {
+     "de": "Meglio una pistola",
+     "cena": "20261123-091830-069"
+    },
+    {
+     "de": "Un altro errore",
+     "cena": "20261123-091830-067"
+    },
+    {
+     "de": "E non credere",
+     "cena": "20261121-222939-014"
+    },
+    {
+     "de": "quelle nel cloud",
+     "cena": "20261121-222939-013"
+    },
+    {
+     "de": "Tu come entri",
+     "cena": "20261123-091830-066"
+    }
+   ],
+   "titulo_yt": "GTA 6: l'errore da NON fare nelle rapine in banca 🏦 #Shorts",
+   "descricao": "Tre errori da evitare nelle rapine in banca di GTA 6. Fonte: Games.gg.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Tu come entri nelle banche? 😱 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-bank-heists-guide-vault-access-clean-getaways/"
+  },
+  {
+   "id": "c5",
+   "hora": "19:30",
+   "curiosita": true,
+   "tag": "Segreto",
+   "titulo": "Il cane in mare aperto",
+   "gancho": "NUOTA LONTANO: IL *SEGRETO* DEL CANE",
+   "texto": "Nessuno ti dice cosa succede se nuoti lontano dalla costa. Vai in mare aperto, per esempio nella baia di Gambit, e aspetta di sentire un cane che abbaia. Secondo Red Bull, resta a bordo e arrivi a un'isola. Lì trovi un portafoglio con 1.218 dollari e un paio di occhiali da sole. Un segreto piccolo, ma utile. Tu l'hai trovato?",
+   "cenas": [
+    {
+     "de": "Nessuno ti dice",
+     "cena": "20261121-222939-085"
+    },
+    {
+     "de": "Vai in mare",
+     "cena": "20261121-222939-095"
+    },
+    {
+     "de": "per esempio nella",
+     "cena": "20261121-222939-091"
+    },
+    {
+     "de": "e aspetta di",
+     "cena": "20261121-222939-099"
+    },
+    {
+     "de": "Secondo Red Bull",
+     "cena": "20261121-222939-088"
+    },
+    {
+     "de": "arrivi a un",
+     "cena": "20261121-222939-103"
+    },
+    {
+     "de": "Lì trovi un",
+     "cena": "20261121-222939-116"
+    },
+    {
+     "de": "Un segreto piccolo",
+     "cena": "20261121-222939-114"
+    },
+    {
+     "de": "Tu l'hai trovato",
+     "cena": "20261121-222939-120"
+    }
+   ],
+   "titulo_yt": "GTA 6: il segreto del cane in mare aperto 🐶 #Shorts",
+   "descricao": "Nuota in mare aperto, segui il cane e trova un portafoglio con 1.218 dollari. Fonte: Red Bull.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Tu l'hai trovato? 🐶 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://www.redbull.com/id-id/gta-6-easter-eggs"
+  },
+  {
+   "id": "c6",
+   "hora": "22:00",
+   "curiosita": true,
+   "tag": "Segreto",
+   "titulo": "Il monumento non risolto",
+   "gancho": "NESSUNO HA RISOLTO IL *MONUMENTO*",
+   "texto": "Nessuno ha capito questo mistero di GTA 6. Nel Manifest Canyon c'è il Monumento della Supremazia di Leonida. Quando ti avvicini, il controller vibra ed emette dei bip simili al codice Morse. Ci sono anche dei cerchi di pietre in cima al monte Kalaga. Secondo Red Bull, nessuno l'ha ancora risolto. Tu hai un'idea di cosa significhi?",
+   "cenas": [
+    {
+     "de": "Nessuno ha capito",
+     "cena": "20261121-222939-019"
+    },
+    {
+     "de": "Nel Manifest Canyon",
+     "cena": "20261121-222939-017"
+    },
+    {
+     "de": "Quando ti avvicini",
+     "cena": "20261121-222939-021"
+    },
+    {
+     "de": "il controller vibra",
+     "cena": "20261121-222939-022"
+    },
+    {
+     "de": "Ci sono anche",
+     "cena": "20261121-222939-073"
+    },
+    {
+     "de": "Secondo Red Bull",
+     "cena": "20261121-222939-074"
+    },
+    {
+     "de": "Tu hai un",
+     "cena": "20261121-222939-076"
+    }
+   ],
+   "titulo_yt": "GTA 6: il mistero del monumento che nessuno ha risolto 😱 #Shorts",
+   "descricao": "Un monumento nel Manifest Canyon fa vibrare il controller con bip in stile Morse. Fonte: Red Bull.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Tu hai un'idea? 😱 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://www.redbull.com/id-id/gta-6-easter-eggs"
+  }
+ ]
+}

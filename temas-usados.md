@@ -254,3 +254,10 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-06 | dia-26/c4 | Trucco | Auto riconosciuta: abbandonala, Lucia le dà fuoco nell'anteprima Netflix | Beebom
 2026-12-06 | dia-26/c5 | Segreto | Uomo del garage a Belville convinto di essere in un videogioco | Dexerto
 2026-12-06 | dia-26/c6 | Segreto | Film di Michael, podcast con Wade, libro di Red Dead | The Loadout
+
+2026-12-07 | dia-27/c1 | Trucco | Caveau: 4 stelle subito, auto di scorta in parcheggio a piani, vendi a Yasmani | Games.gg
+2026-12-07 | dia-27/c2 | Trucco | Bottino nell'auto: deposito se arrestato, borse perse se muori; scappa prima delle manette | Games.gg
+2026-12-07 | dia-27/c3 | Curiosità | Niente furto con un tasto: Slim Jim e Key Cloner (Rob Nelson/IGN) | Notebookcheck
+2026-12-07 | dia-27/c4 | Trucco | Banca: niente fucile, esplosivo rovina casseforti, telecamere cloud | Games.gg
+2026-12-07 | dia-27/c5 | Segreto | Cane in mare aperto: isola con portafoglio 1.218$ e occhiali | Red Bull
+2026-12-07 | dia-27/c6 | Segreto | Monumento della Supremazia di Leonida: controller vibra, bip Morse, irrisolto | Red Bull
