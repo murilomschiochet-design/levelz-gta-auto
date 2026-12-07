@@ -2798,7 +2798,10 @@
    "sessao": "20261123-000618",
    "n": 49,
    "origem": "L01@389s",
-   "folha": "gameplay/cenas/folhas/20261123-000618-2.jpg"
+   "folha": "gameplay/cenas/folhas/20261123-000618-2.jpg",
+   "usos": [
+    "dia-27"
+   ]
   },
   {
    "id": "20261123-000618-050",
@@ -2878,7 +2881,10 @@
    "sessao": "20261123-000618",
    "n": 59,
    "origem": "L01@469s",
-   "folha": "gameplay/cenas/folhas/20261123-000618-2.jpg"
+   "folha": "gameplay/cenas/folhas/20261123-000618-2.jpg",
+   "usos": [
+    "dia-27"
+   ]
   },
   {
    "id": "20261123-000618-060",
@@ -2886,7 +2892,10 @@
    "sessao": "20261123-000618",
    "n": 60,
    "origem": "L01@477s",
-   "folha": "gameplay/cenas/folhas/20261123-000618-2.jpg"
+   "folha": "gameplay/cenas/folhas/20261123-000618-2.jpg",
+   "usos": [
+    "dia-27"
+   ]
   },
   {
    "id": "20261123-000618-061",
@@ -2912,7 +2921,8 @@
    "origem": "L01@501s",
    "folha": "gameplay/cenas/folhas/20261123-000618-2.jpg",
    "usos": [
-    "dia-21"
+    "dia-21",
+    "dia-27"
    ]
   },
   {
@@ -4366,7 +4376,8 @@
    "usos": [
     "dia-17",
     "dia-23",
-    "dia-25"
+    "dia-25",
+    "dia-27"
    ]
   },
   {
@@ -4379,7 +4390,8 @@
    "usos": [
     "dia-22",
     "dia-23",
-    "dia-25"
+    "dia-25",
+    "dia-27"
    ]
   },
   {
@@ -4419,7 +4431,8 @@
     "dia-20",
     "dia-23",
     "dia-24",
-    "dia-25"
+    "dia-25",
+    "dia-27"
    ]
   },
   {
@@ -4451,7 +4464,8 @@
     "dia-22",
     "dia-23",
     "dia-24",
-    "dia-25"
+    "dia-25",
+    "dia-27"
    ]
   },
   {
@@ -4467,7 +4481,8 @@
     "dia-22",
     "dia-23",
     "dia-24",
-    "dia-25"
+    "dia-25",
+    "dia-27"
    ]
   },
   {
@@ -4496,7 +4511,8 @@
     "dia-20",
     "dia-23",
     "dia-24",
-    "dia-25"
+    "dia-25",
+    "dia-27"
    ]
   },
   {
@@ -4511,7 +4527,8 @@
     "dia-20",
     "dia-23",
     "dia-24",
-    "dia-25"
+    "dia-25",
+    "dia-27"
    ]
   },
   {
@@ -4547,7 +4564,8 @@
    "folha": "gameplay/cenas/folhas/20261121-222939-1.jpg",
    "usos": [
     "dia-20",
-    "dia-23"
+    "dia-23",
+    "dia-27"
    ]
   },
   {
@@ -4571,7 +4589,8 @@
    "folha": "gameplay/cenas/folhas/20261121-222939-1.jpg",
    "usos": [
     "dia-25",
-    "dia-26"
+    "dia-26",
+    "dia-27"
    ]
   },
   {
@@ -4591,7 +4610,8 @@
    "folha": "gameplay/cenas/folhas/20261121-222939-1.jpg",
    "usos": [
     "dia-20",
-    "dia-25"
+    "dia-25",
+    "dia-27"
    ]
   },
   {
@@ -4604,7 +4624,8 @@
    "usos": [
     "dia-20",
     "dia-23",
-    "dia-25"
+    "dia-25",
+    "dia-27"
    ]
   },
   {
@@ -5076,7 +5097,10 @@
    "sessao": "20261121-222939",
    "n": 73,
    "origem": "LB@596s",
-   "folha": "gameplay/cenas/folhas/20261121-222939-2.jpg"
+   "folha": "gameplay/cenas/folhas/20261121-222939-2.jpg",
+   "usos": [
+    "dia-27"
+   ]
   },
   {
    "id": "20261121-222939-074",
@@ -5084,7 +5108,10 @@
    "sessao": "20261121-222939",
    "n": 74,
    "origem": "LB@604s",
-   "folha": "gameplay/cenas/folhas/20261121-222939-2.jpg"
+   "folha": "gameplay/cenas/folhas/20261121-222939-2.jpg",
+   "usos": [
+    "dia-27"
+   ]
   },
   {
    "id": "20261121-222939-075",
@@ -5100,7 +5127,10 @@
    "sessao": "20261121-222939",
    "n": 76,
    "origem": "LB@620s",
-   "folha": "gameplay/cenas/folhas/20261121-222939-2.jpg"
+   "folha": "gameplay/cenas/folhas/20261121-222939-2.jpg",
+   "usos": [
+    "dia-27"
+   ]
   },
   {
    "id": "20261121-222939-077",
@@ -5189,7 +5219,8 @@
    "folha": "gameplay/cenas/folhas/20261121-222939-3.jpg",
    "usos": [
     "dia-19",
-    "dia-20"
+    "dia-20",
+    "dia-27"
    ]
   },
   {
@@ -5222,7 +5253,8 @@
    "origem": "LB@716s",
    "folha": "gameplay/cenas/folhas/20261121-222939-3.jpg",
    "usos": [
-    "dia-19"
+    "dia-19",
+    "dia-27"
    ]
   },
   {
@@ -5250,7 +5282,10 @@
    "sessao": "20261121-222939",
    "n": 91,
    "origem": "LB@740s",
-   "folha": "gameplay/cenas/folhas/20261121-222939-3.jpg"
+   "folha": "gameplay/cenas/folhas/20261121-222939-3.jpg",
+   "usos": [
+    "dia-27"
+   ]
   },
   {
    "id": "20261121-222939-092",
@@ -5289,7 +5324,10 @@
    "sessao": "20261121-222939",
    "n": 95,
    "origem": "LB@772s",
-   "folha": "gameplay/cenas/folhas/20261121-222939-3.jpg"
+   "folha": "gameplay/cenas/folhas/20261121-222939-3.jpg",
+   "usos": [
+    "dia-27"
+   ]
   },
   {
    "id": "20261121-222939-096",
@@ -5321,7 +5359,10 @@
    "sessao": "20261121-222939",
    "n": 99,
    "origem": "LB@804s",
-   "folha": "gameplay/cenas/folhas/20261121-222939-3.jpg"
+   "folha": "gameplay/cenas/folhas/20261121-222939-3.jpg",
+   "usos": [
+    "dia-27"
+   ]
   },
   {
    "id": "20261121-222939-100",
@@ -5356,7 +5397,10 @@
    "sessao": "20261121-222939",
    "n": 103,
    "origem": "LB@836s",
-   "folha": "gameplay/cenas/folhas/20261121-222939-3.jpg"
+   "folha": "gameplay/cenas/folhas/20261121-222939-3.jpg",
+   "usos": [
+    "dia-27"
+   ]
   },
   {
    "id": "20261121-222939-104",
@@ -5449,7 +5493,8 @@
    "origem": "LB@924s",
    "folha": "gameplay/cenas/folhas/20261121-222939-3.jpg",
    "usos": [
-    "dia-19"
+    "dia-19",
+    "dia-27"
    ]
   },
   {
@@ -5470,7 +5515,10 @@
    "sessao": "20261121-222939",
    "n": 116,
    "origem": "LB@940s",
-   "folha": "gameplay/cenas/folhas/20261121-222939-3.jpg"
+   "folha": "gameplay/cenas/folhas/20261121-222939-3.jpg",
+   "usos": [
+    "dia-27"
+   ]
   },
   {
    "id": "20261121-222939-117",
@@ -5478,7 +5526,10 @@
    "sessao": "20261121-222939",
    "n": 117,
    "origem": "LB@948s",
-   "folha": "gameplay/cenas/folhas/20261121-222939-3.jpg"
+   "folha": "gameplay/cenas/folhas/20261121-222939-3.jpg",
+   "usos": [
+    "dia-27"
+   ]
   },
   {
    "id": "20261121-222939-118",
@@ -5507,7 +5558,8 @@
    "origem": "LB@972s",
    "folha": "gameplay/cenas/folhas/20261121-222939-3.jpg",
    "usos": [
-    "dia-19"
+    "dia-19",
+    "dia-27"
    ]
   },
   {
@@ -8408,7 +8460,8 @@
    "origem": "LB@124s",
    "folha": "gameplay/cenas/folhas/20261122-230202-1.jpg",
    "usos": [
-    "dia-15"
+    "dia-15",
+    "dia-27"
    ]
   },
   {
@@ -8439,7 +8492,10 @@
    "sessao": "20261122-230202",
    "n": 17,
    "origem": "LB@148s",
-   "folha": "gameplay/cenas/folhas/20261122-230202-1.jpg"
+   "folha": "gameplay/cenas/folhas/20261122-230202-1.jpg",
+   "usos": [
+    "dia-27"
+   ]
   },
   {
    "id": "20261122-230202-018",
@@ -8477,7 +8533,8 @@
    "folha": "gameplay/cenas/folhas/20261122-230202-1.jpg",
    "usos": [
     "dia-15",
-    "dia-26"
+    "dia-26",
+    "dia-27"
    ]
   },
   {
@@ -8489,7 +8546,8 @@
    "folha": "gameplay/cenas/folhas/20261122-230202-1.jpg",
    "usos": [
     "dia-15",
-    "dia-22"
+    "dia-22",
+    "dia-27"
    ]
   },
   {
@@ -8501,7 +8559,8 @@
    "folha": "gameplay/cenas/folhas/20261122-230202-1.jpg",
    "usos": [
     "dia-15",
-    "dia-20"
+    "dia-20",
+    "dia-27"
    ]
   },
   {
@@ -8512,7 +8571,8 @@
    "origem": "LB@204s",
    "folha": "gameplay/cenas/folhas/20261122-230202-1.jpg",
    "usos": [
-    "dia-20"
+    "dia-20",
+    "dia-27"
    ]
   },
   {
@@ -8536,7 +8596,8 @@
    "origem": "LB@220s",
    "folha": "gameplay/cenas/folhas/20261122-230202-1.jpg",
    "usos": [
-    "dia-20"
+    "dia-20",
+    "dia-27"
    ]
   },
   {
@@ -8550,7 +8611,8 @@
     "dia-15",
     "dia-20",
     "dia-22",
-    "dia-26"
+    "dia-26",
+    "dia-27"
    ]
   },
   {
@@ -8563,7 +8625,8 @@
    "usos": [
     "dia-15",
     "dia-20",
-    "dia-26"
+    "dia-26",
+    "dia-27"
    ]
   },
   {
@@ -8590,7 +8653,8 @@
    "folha": "gameplay/cenas/folhas/20261122-230202-1.jpg",
    "usos": [
     "dia-19",
-    "dia-20"
+    "dia-20",
+    "dia-27"
    ]
   },
   {
@@ -8603,7 +8667,8 @@
    "usos": [
     "dia-15",
     "dia-20",
-    "dia-22"
+    "dia-22",
+    "dia-27"
    ]
   },
   {
@@ -8630,7 +8695,8 @@
     "dia-19",
     "dia-20",
     "dia-22",
-    "dia-26"
+    "dia-26",
+    "dia-27"
    ]
   },
   {
@@ -8643,7 +8709,8 @@
    "usos": [
     "dia-19",
     "dia-20",
-    "dia-22"
+    "dia-22",
+    "dia-27"
    ]
   },
   {
@@ -8656,7 +8723,8 @@
    "usos": [
     "dia-19",
     "dia-20",
-    "dia-22"
+    "dia-22",
+    "dia-27"
    ]
   },
   {
@@ -8670,7 +8738,8 @@
     "dia-15",
     "dia-19",
     "dia-20",
-    "dia-22"
+    "dia-22",
+    "dia-27"
    ]
   },
   {
@@ -8718,7 +8787,8 @@
    "origem": "LB@332s",
    "folha": "gameplay/cenas/folhas/20261122-230202-1.jpg",
    "usos": [
-    "dia-20"
+    "dia-20",
+    "dia-27"
    ]
   },
   {
@@ -13123,7 +13193,8 @@
    "folha": "gameplay/cenas/folhas/20261123-091830-2.jpg",
    "usos": [
     "dia-14",
-    "dia-21"
+    "dia-21",
+    "dia-27"
    ]
   },
   {
@@ -13132,7 +13203,10 @@
    "sessao": "20261123-091830",
    "n": 65,
    "origem": "LB@532s",
-   "folha": "gameplay/cenas/folhas/20261123-091830-2.jpg"
+   "folha": "gameplay/cenas/folhas/20261123-091830-2.jpg",
+   "usos": [
+    "dia-27"
+   ]
   },
   {
    "id": "20261123-091830-066",
@@ -13143,7 +13217,8 @@
    "folha": "gameplay/cenas/folhas/20261123-091830-2.jpg",
    "usos": [
     "dia-21",
-    "dia-22"
+    "dia-22",
+    "dia-27"
    ]
   },
   {
@@ -13155,7 +13230,8 @@
    "folha": "gameplay/cenas/folhas/20261123-091830-2.jpg",
    "usos": [
     "dia-21",
-    "dia-22"
+    "dia-22",
+    "dia-27"
    ]
   },
   {
@@ -13169,7 +13245,8 @@
     "dia-14",
     "dia-16",
     "dia-21",
-    "dia-22"
+    "dia-22",
+    "dia-27"
    ]
   },
   {
@@ -13181,7 +13258,8 @@
    "folha": "gameplay/cenas/folhas/20261123-091830-2.jpg",
    "usos": [
     "dia-21",
-    "dia-22"
+    "dia-22",
+    "dia-27"
    ]
   },
   {
@@ -13192,7 +13270,8 @@
    "origem": "LB@572s",
    "folha": "gameplay/cenas/folhas/20261123-091830-2.jpg",
    "usos": [
-    "dia-14"
+    "dia-14",
+    "dia-27"
    ]
   },
   {
