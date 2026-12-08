@@ -332,7 +332,7 @@ def gerar_short(s, pasta, banco):
     filtro += f"[vc]subtitles='{os.path.basename(ass)}':fontsdir='../../modelo/fonts'[vf];"   # cwd = saida/dia-XX
     if LAYOUT == "tela_cheia":       # TikTok (08/12): logo do GTA 6 em cima da legenda durante o gancho, some aos poucos
         filtro = filtro[:-5] + "[vs];"
-    filtro += f"[{n}:a]volume=1.6,adelay={int(off_voz * 1000)}:all=1,apad[vz];"
+    filtro += f"[{n}:a]volume={1.25 if LAYOUT == 'tela_cheia' else 1.6},adelay={int(off_voz * 1000)}:all=1,apad[vz];"
     # efeitos sonoros: clique de câmera em cada flash, impacto quando a voz entra, whoosh em cada troca de cena
     sons = []
     for k in range(len(intro)):
@@ -364,7 +364,7 @@ def gerar_short(s, pasta, banco):
                    f"afade=t=out:st={max(0, total - 1.2):.2f}:d=1.2[mu];")
         mix += "[mu]"
         extra = 1
-    filtro += f"{mix}amix=inputs={2 + len(sons) + extra}:duration=first:normalize=0[af]"
+    filtro += f"{mix}amix=inputs={2 + len(sons) + extra}:duration=first:normalize=0" + (",alimiter=limit=0.8:level=false" if LAYOUT == "tela_cheia" else "") + "[af]"
     saida = os.path.join(pasta, f"{s['id']}.mp4")
     r = subprocess.run(["ffmpeg", "-y", "-v", "error"] + entradas + ["-filter_complex", filtro, "-map", "[vf]", "-map", "[af]",
                         "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-maxrate", "3500k", "-bufsize", "7M",   # < 10 MB (TikTok)
