@@ -48,6 +48,7 @@ MEIO_Y, MEIO_H = 470, 1060        # faixa do meio (gameplay) no layout "faixas"
 if LAYOUT == "tela_cheia":
     FLASH_N = 0
 ABERTURA_DUR = 1.8
+LOGO_W, LOGO_Y, LOGO_ATE, LOGO_FADE = 300, 800, 2.2, 1.3   # TikTok: largura, base (px), some a partir de / durante (s)
 USAR_ABERTURA = False     # 08/12: Murilo não gostou da cena de ação solta no começo; o vídeo abre direto na 1ª cena do roteiro
 ABERTURAS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gameplay", "aberturas.json")
 
@@ -326,6 +327,8 @@ def gerar_short(s, pasta, banco):
     entradas += ["-i", base + ".mp3"]
     filtro = "".join(partes) + "".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[vc][ac];"
     filtro += f"[vc]subtitles='{os.path.basename(ass)}':fontsdir='../../modelo/fonts'[vf];"   # cwd = saida/dia-XX
+    if LAYOUT == "tela_cheia":       # TikTok (08/12): logo do GTA 6 em cima da legenda durante o gancho, some aos poucos
+        filtro = filtro[:-5] + "[vs];"
     filtro += f"[{n}:a]volume=1.6,adelay={int(off_voz * 1000)}:all=1,apad[vz];"
     # efeitos sonoros: clique de câmera em cada flash, impacto quando a voz entra, whoosh em cada troca de cena
     sons = []
@@ -344,6 +347,10 @@ def gerar_short(s, pasta, banco):
     for j, (nome, quando, vol) in enumerate(sons):
         entradas += ["-i", os.path.join(BASE, "assets", "sfx", nome + ".wav")]
         filtro += f"[{k0 + j}:a]aresample=48000,volume={vol},adelay={int(max(0, quando) * 1000)}:all=1[s{j}];"
+    if LAYOUT == "tela_cheia":
+        entradas += ["-loop", "1", "-t", f"{LOGO_ATE + LOGO_FADE + 0.2:.2f}", "-i", os.path.join(BASE, "modelo", "logo-gta6.png")]
+        filtro += (f"[{k0 + len(sons)}:v]scale={LOGO_W}:-1,format=rgba,fade=t=out:st={LOGO_ATE}:d={LOGO_FADE}:alpha=1[lg];"
+                   f"[vs][lg]overlay=(W-w)/2:{LOGO_Y}-h:eof_action=pass[vf];")
     mix = "[ac][vz]" + "".join(f"[s{j}]" for j in range(len(sons)))
     filtro += f"{mix}amix=inputs={2 + len(sons)}:duration=first:normalize=0[af]"
     saida = os.path.join(pasta, f"{s['id']}.mp4")
