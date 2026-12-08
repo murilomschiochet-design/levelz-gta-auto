@@ -51,7 +51,7 @@ if LAYOUT == "tela_cheia":
 ABERTURA_DUR = 1.8
 LOGO_W, LOGO_Y, LOGO_ATE, LOGO_FADE = 300, 800, 2.2, 1.3   # TikTok: largura, base (px), some a partir de / durante (s)
 MUSICAS = sorted(glob.glob(os.path.join(BASE, "musica", "*.mp3")))   # trilhas livres da YouTube Audio Library
-MUSICA_VOL = 0.11
+MUSICA_VOL = 0.05
 USAR_ABERTURA = False     # 08/12: Murilo não gostou da cena de ação solta no começo; o vídeo abre direto na 1ª cena do roteiro
 ABERTURAS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gameplay", "aberturas.json")
 
