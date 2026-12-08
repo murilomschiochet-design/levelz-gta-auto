@@ -33,6 +33,7 @@
   ],
   "longo_gameplay": false,
   "curiosita_por_dia": 6,
+  "curiosita_layout": "tela_cheia",
   "horas_curiosita": [
     "10:00",
     "12:00",
