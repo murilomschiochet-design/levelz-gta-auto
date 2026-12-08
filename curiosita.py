@@ -48,6 +48,7 @@ MEIO_Y, MEIO_H = 470, 1060        # faixa do meio (gameplay) no layout "faixas"
 if LAYOUT == "tela_cheia":
     FLASH_N = 0
 ABERTURA_DUR = 1.8
+USAR_ABERTURA = False     # 08/12: Murilo não gostou da cena de ação solta no começo; o vídeo abre direto na 1ª cena do roteiro
 ABERTURAS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gameplay", "aberturas.json")
 
 
@@ -290,7 +291,7 @@ def gerar_short(s, pasta, banco):
     distintas = list(dict.fromkeys(cid for cid, _ in plano))
     intro = [(distintas[(k * 2) % len(distintas)], FLASH_DUR) for k in range(FLASH_N)] if FLASH_N else []
     abre = []
-    if LAYOUT == "tela_cheia":
+    if LAYOUT == "tela_cheia" and USAR_ABERTURA:
         ab = escolher_abertura(por_id, ABERTURAS_DO_LOTE)
         if ab:
             abre = [(ab, ABERTURA_DUR)]
@@ -334,13 +335,11 @@ def gerar_short(s, pasta, banco):
         sons.append(("boom", off, 0.6))
     if LAYOUT == "faixas" and s.get("gancho"):
         sons.append(("scatto", max(6.0, fim * 0.45), 0.6))      # clique junto do botão "SEGUI"
-    if abre:
-        sons.append(("boom", 0.0, 0.45))
-        sons.append(("whoosh", ABERTURA_DUR - 0.15, 0.35))
     t = off + sum(d for _, d in abre)
     for cid, d in plano[:-1]:
         t += d
-        sons.append(("whoosh", t - 0.15, 0.35))
+        if LAYOUT != "tela_cheia":        # TikTok (08/12): Murilo não quer som nas trocas de cena
+            sons.append(("whoosh", t - 0.15, 0.35))
     k0 = n + 1
     for j, (nome, quando, vol) in enumerate(sons):
         entradas += ["-i", os.path.join(BASE, "assets", "sfx", nome + ".wav")]
