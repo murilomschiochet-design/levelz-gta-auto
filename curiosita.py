@@ -11,6 +11,7 @@ Cada short do roteiro (escrito pela rotina das 08:30, veja ROTINA.md):
 gameplay/cenas.json (o painel de cortes do PC corta e publica; folhas de contato em gameplay/cenas/folhas/).
 """
 import asyncio
+import glob
 import json
 import os
 import re
@@ -49,6 +50,8 @@ if LAYOUT == "tela_cheia":
     FLASH_N = 0
 ABERTURA_DUR = 1.8
 LOGO_W, LOGO_Y, LOGO_ATE, LOGO_FADE = 300, 800, 2.2, 1.3   # TikTok: largura, base (px), some a partir de / durante (s)
+MUSICAS = sorted(glob.glob(os.path.join(BASE, "musica", "*.mp3")))   # trilhas livres da YouTube Audio Library
+MUSICA_VOL = 0.22
 USAR_ABERTURA = False     # 08/12: Murilo não gostou da cena de ação solta no começo; o vídeo abre direto na 1ª cena do roteiro
 ABERTURAS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gameplay", "aberturas.json")
 
@@ -322,7 +325,7 @@ def gerar_short(s, pasta, banco):
         if LAYOUT == "faixas":       # a cena vira a faixa do meio, com fundo preto em cima e embaixo
             efeito += f",crop=1080:{MEIO_H}:0:(ih-{MEIO_H})/2,pad=1080:1920:0:{MEIO_Y}:color=0x0A0A0C,setsar=1"
         partes.append(f"[{i}:v]scale=1080:1920,setsar=1,fps=30{efeito},trim=duration={d:.3f},setpts=PTS-STARTPTS[v{i}];"
-                      f"[{i}:a]aresample=48000,apad,atrim=duration={d:.3f},asetpts=PTS-STARTPTS,volume={0 if flash else 0.55 if forte else 0.10}[a{i}];")
+                      f"[{i}:a]aresample=48000,apad,atrim=duration={d:.3f},asetpts=PTS-STARTPTS,volume={0 if flash or LAYOUT == 'tela_cheia' else 0.55 if forte else 0.10}[a{i}];")   # TikTok: sem som do jogo
     n = len(intro) + len(abre) + len(plano)
     entradas += ["-i", base + ".mp3"]
     filtro = "".join(partes) + "".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[vc][ac];"
@@ -352,7 +355,16 @@ def gerar_short(s, pasta, banco):
         filtro += (f"[{k0 + len(sons)}:v]scale={LOGO_W}:-1,format=rgba,fade=t=out:st={LOGO_ATE}:d={LOGO_FADE}:alpha=1[lg];"
                    f"[vs][lg]overlay=(W-w)/2:{LOGO_Y}-h:eof_action=pass[vf];")
     mix = "[ac][vz]" + "".join(f"[s{j}]" for j in range(len(sons)))
-    filtro += f"{mix}amix=inputs={2 + len(sons)}:duration=first:normalize=0[af]"
+    extra = 0
+    if LAYOUT == "tela_cheia" and MUSICAS:   # TikTok (08/12): música livre (YouTube Audio Library) no fundo, no lugar do som do jogo
+        k = sum(map(ord, os.path.basename(pasta) + s["id"]))
+        entradas += ["-ss", str(20 + k % 90), "-i", MUSICAS[k % len(MUSICAS)]]
+        total = sum(d for _, d in intro + abre + plano)
+        filtro += (f"[{k0 + len(sons) + 1}:a]aresample=48000,volume={MUSICA_VOL},afade=t=in:d=0.3,"
+                   f"afade=t=out:st={max(0, total - 1.2):.2f}:d=1.2[mu];")
+        mix += "[mu]"
+        extra = 1
+    filtro += f"{mix}amix=inputs={2 + len(sons) + extra}:duration=first:normalize=0[af]"
     saida = os.path.join(pasta, f"{s['id']}.mp4")
     r = subprocess.run(["ffmpeg", "-y", "-v", "error"] + entradas + ["-filter_complex", filtro, "-map", "[vf]", "-map", "[af]",
                         "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-maxrate", "3500k", "-bufsize", "7M",   # < 10 MB (TikTok)
