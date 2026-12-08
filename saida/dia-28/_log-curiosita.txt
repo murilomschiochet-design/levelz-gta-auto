@@ -1,0 +1,13 @@
+ c1 10:00 SENZA *TESTIMONI* LA POLIZIA NON ARRIVA
+   não achei "possono chiamare il 911" na narração: pulei essa cena
+    ok: 19.2 s, 11 cenas
+ c2 12:00 L'ERRORE: COLPI NELLA STESSA *ZONA*
+    ok: 19.2 s, 10 cenas
+ c3 14:30 NON CONSEGNARE L'AUTO *ROVINATA*
+    ok: 19.6 s, 10 cenas
+ c4 17:00 UNO SVILUPPATORE *ROCKSTAR* SI È PERSO
+    ok: 20.0 s, 10 cenas
+ c5 19:30 LA CARTOLINA CHE PARLA DI *GTA 7*
+    ok: 19.5 s, 10 cenas
+ c6 22:00 SCANSIONA I *QR CODE* IN GTA 6
+    ok: 17.2 s, 8 cenas
