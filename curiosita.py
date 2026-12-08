@@ -40,7 +40,9 @@ FLASH_N = int(CONFIG.get("curiosita_flashes", 5))      # abertura: cortes rápid
 FLASH_DUR = 0.2
 # "faixas": título fixo numa faixa preta em cima, gameplay no meio, legenda numa faixa preta embaixo (estilo dos shorts
 # de "final explicado" que bombam); "tela_cheia": o estilo antigo (gameplay na tela toda, legenda no meio)
-LAYOUT = CONFIG.get("curiosita_layout", "faixas")
+# Desde 08/12 o TikTok usa "tela_cheia" (pedido do Murilo): roteiros tt-* ou LAYOUT=... no ambiente. O YouTube segue no config.
+LAYOUT = os.environ.get("CURIOSITA_LAYOUT") or ("tela_cheia" if len(sys.argv) > 1 and sys.argv[1].startswith("tt-")
+                                                 else CONFIG.get("curiosita_layout", "faixas"))
 MEIO_Y, MEIO_H = 470, 1060        # faixa do meio (gameplay) no layout "faixas"
 
 
@@ -153,7 +155,8 @@ def legenda_ass(palavras, texto, gancho, fim, destino, off=0.0, intro=None):
         bate = "".join(f"\\t({k * 200},{k * 200 + 60},\\fscx118\\fscy118)\\t({k * 200 + 60},{k * 200 + 160},\\fscx104\\fscy104)"
                        for k in range(int(intro / 0.2)))
         linhas.append(f"Dialogue: 1,{ts(0)},{ts(intro + 2.2)},Gancho,,0,0,0,,{{\\an5\\pos(540,330)\\fad(0,250)"
-                      f"\\fscx135\\fscy135{bate}\\t({int(intro * 1000)},{int(intro * 1000) + 200},\\fscx100\\fscy100)}}{esc(gancho)}")
+                      f"\\fscx135\\fscy135{bate}\\t({int(intro * 1000)},{int(intro * 1000) + 200},\\fscx100\\fscy100)}}"
+                      + re.sub(r"\*(.+?)\*", lambda m: "{\\c&H00D6FF&}" + m.group(1) + "{\\c&HFFFFFF&}", esc(gancho)))
     for gi, g in enumerate(grupos):
         for i, p in enumerate(g):
             prox = g[i + 1]["t"] if i + 1 < len(g) else (grupos[gi + 1][0]["t"] if gi + 1 < len(grupos) else fim)
