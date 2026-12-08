@@ -44,6 +44,31 @@ FLASH_DUR = 0.2
 LAYOUT = os.environ.get("CURIOSITA_LAYOUT") or ("tela_cheia" if len(sys.argv) > 1 and sys.argv[1].startswith("tt-")
                                                  else CONFIG.get("curiosita_layout", "faixas"))
 MEIO_Y, MEIO_H = 470, 1060        # faixa do meio (gameplay) no layout "faixas"
+# tela cheia (TikTok, 08/12): sem título em cima e sem flashes; abre com uma cena forte (gameplay/aberturas.json) com o som do jogo alto
+if LAYOUT == "tela_cheia":
+    FLASH_N = 0
+ABERTURA_DUR = 1.8
+ABERTURAS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gameplay", "aberturas.json")
+
+
+def escolher_abertura(por_id, ja):
+    """A cena de abertura menos usada (e que ainda não saiu neste lote); conta o uso em aberturas.json."""
+    if not os.path.exists(ABERTURAS):
+        return None
+    doc = json.load(open(ABERTURAS, encoding="utf-8"))
+    cands = [c for c in doc["cenas"] if c in por_id and c not in ja] or [c for c in doc["cenas"] if c in por_id]
+    if not cands:
+        return None
+    c = min(cands, key=lambda x: (doc["usos"].get(x, 0), doc["cenas"].index(x)))
+    doc["usos"][c] = doc["usos"].get(c, 0) + 1
+    json.dump(doc, open(ABERTURAS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    ja.add(c)
+    return c
+
+
+ABERTURAS_DO_LOTE = set()
+_ACAO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gameplay", "acao.json")
+BARRA = {k: v.get("barra", 0) for k, v in json.load(open(_ACAO, encoding="utf-8")).items()} if os.path.exists(_ACAO) else {}
 
 
 def rodar(cmd):
@@ -150,7 +175,7 @@ def legenda_ass(palavras, texto, gancho, fim, destino, off=0.0, intro=None):
         cta = max(6.0, fim * 0.45)          # botão "SEGUI" no meio do vídeo
         linhas.append(f"Dialogue: 2,{ts(cta)},{ts(cta + 1.4)},Cta,,0,0,0,,{{\\an5\\pos(540,{MEIO_Y + MEIO_H // 2})\\fad(80,150)"
                       f"\\fscx60\\fscy60\\t(0,140,\\fscx112\\fscy112)\\t(140,260,\\fscx100\\fscy100)}}  + SEGUI  ")
-    elif gancho:
+    elif gancho and LAYOUT != "tela_cheia":     # na tela cheia não tem título: o gancho é falado + cena forte
         # entra GRANDE já no 1º flash e "bate" a cada clique, depois assenta e fica até 2 s depois da voz começar
         bate = "".join(f"\\t({k * 200},{k * 200 + 60},\\fscx118\\fscy118)\\t({k * 200 + 60},{k * 200 + 160},\\fscx104\\fscy104)"
                        for k in range(int(intro / 0.2)))
@@ -264,7 +289,12 @@ def gerar_short(s, pasta, banco):
     # abertura: FLASH_N cortes de FLASH_DUR s de cenas diferentes do próprio short, com flash branco e zoom
     distintas = list(dict.fromkeys(cid for cid, _ in plano))
     intro = [(distintas[(k * 2) % len(distintas)], FLASH_DUR) for k in range(FLASH_N)] if FLASH_N else []
-    resto = off                                            # o 1º segundo das cenas normais vira os flashes
+    abre = []
+    if LAYOUT == "tela_cheia":
+        ab = escolher_abertura(por_id, ABERTURAS_DO_LOTE)
+        if ab:
+            abre = [(ab, ABERTURA_DUR)]
+    resto = off + sum(d for _, d in abre)                  # o começo das cenas normais vira os flashes / a abertura
     while resto > 0.01 and plano:
         cid, d = plano[0]
         if d - resto > 0.3:
@@ -275,17 +305,23 @@ def gerar_short(s, pasta, banco):
             resto -= d
     off_voz = 0.0
     entradas, partes = [], []
-    for i, (cid, d) in enumerate(intro + plano):
+    for i, (cid, d) in enumerate(intro + abre + plano):
         arq = os.path.join(pasta_cenas, cid + ".mp4")
         baixar(por_id[cid]["url"], arq)
         flash = i < len(intro)
-        entradas += (["-ss", "1.2"] if flash else []) + ["-t", f"{d:.3f}", "-i", arq]
+        forte = len(intro) <= i < len(intro) + len(abre)   # cena de abertura: som do jogo alto e um "soco" de zoom
+        entradas += (["-ss", "1.2"] if flash else ["-ss", "0.3"] if forte else []) + ["-t", f"{d:.3f}", "-i", arq]
         efeito = ",scale=1250:2222,crop=1080:1920,setsar=1,fade=t=in:st=0:d=0.07:color=white" if flash else ""
+        b = BARRA.get(cid, 0) if LAYOUT == "tela_cheia" else 0
+        if b:                        # tira a faixa preta do topo (cutscene) e amplia sem distorcer
+            efeito = f",crop=1080:ih-{b}:0:{b},scale=-2:1920,crop=1080:1920,setsar=1" + efeito
+        if forte:
+            efeito += ",scale=w='1080*(1+0.12*max(0,1-t/0.35))':h='1920*(1+0.12*max(0,1-t/0.35))':eval=frame,crop=1080:1920,setsar=1"
         if LAYOUT == "faixas":       # a cena vira a faixa do meio, com fundo preto em cima e embaixo
             efeito += f",crop=1080:{MEIO_H}:0:(ih-{MEIO_H})/2,pad=1080:1920:0:{MEIO_Y}:color=0x0A0A0C,setsar=1"
         partes.append(f"[{i}:v]scale=1080:1920,setsar=1,fps=30{efeito},trim=duration={d:.3f},setpts=PTS-STARTPTS[v{i}];"
-                      f"[{i}:a]aresample=48000,apad,atrim=duration={d:.3f},asetpts=PTS-STARTPTS,volume={0 if flash else 0.10}[a{i}];")
-    n = len(intro) + len(plano)
+                      f"[{i}:a]aresample=48000,apad,atrim=duration={d:.3f},asetpts=PTS-STARTPTS,volume={0 if flash else 0.55 if forte else 0.10}[a{i}];")
+    n = len(intro) + len(abre) + len(plano)
     entradas += ["-i", base + ".mp3"]
     filtro = "".join(partes) + "".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[vc][ac];"
     filtro += f"[vc]subtitles='{os.path.basename(ass)}':fontsdir='../../modelo/fonts'[vf];"   # cwd = saida/dia-XX
@@ -298,7 +334,10 @@ def gerar_short(s, pasta, banco):
         sons.append(("boom", off, 0.6))
     if LAYOUT == "faixas" and s.get("gancho"):
         sons.append(("scatto", max(6.0, fim * 0.45), 0.6))      # clique junto do botão "SEGUI"
-    t = off
+    if abre:
+        sons.append(("boom", 0.0, 0.45))
+        sons.append(("whoosh", ABERTURA_DUR - 0.15, 0.35))
+    t = off + sum(d for _, d in abre)
     for cid, d in plano[:-1]:
         t += d
         sons.append(("whoosh", t - 0.15, 0.35))
