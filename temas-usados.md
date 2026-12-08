@@ -261,3 +261,10 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-07 | dia-27/c4 | Trucco | Banca: niente fucile, esplosivo rovina casseforti, telecamere cloud | Games.gg
 2026-12-07 | dia-27/c5 | Segreto | Cane in mare aperto: isola con portafoglio 1.218$ e occhiali | Red Bull
 2026-12-07 | dia-27/c6 | Segreto | Monumento della Supremazia di Leonida: controller vibra, bip Morse, irrisolto | Red Bull
+
+2026-12-08 | dia-28/c1 | Trucco | Senza testimone, allarme o telecamera la polizia non parte; civili chiamano il 911 | Newsweek
+2026-12-08 | dia-28/c2 | Trucco | Heat regionale: più crimini nella stessa zona = più pattuglie, aree viola, si raffredda | Engadget
+2026-12-08 | dia-28/c3 | Trucco | Auto danneggiata vale meno; scansione valore, tempo di viaggio, riserva di contanti | Games.gg
+2026-12-08 | dia-28/c4 | Scoperta | Sviluppatore Rockstar (Phil Hooker): due ore senza arrivare alla missione, rapina al minimarket | IBTimes (Bloomberg)
+2026-12-08 | dia-28/c5 | Segreto | Cartolina di Liberty City nel motel (cap. 2), possibile indizio GTA 7 (teoria dei fan) | Dexerto
+2026-12-08 | dia-28/c6 | Segreto | QR code scansionabili col telefono di gioco | GGRecon
