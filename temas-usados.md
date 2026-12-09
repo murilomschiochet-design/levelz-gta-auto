@@ -268,3 +268,9 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-08 | dia-28/c4 | Scoperta | Sviluppatore Rockstar (Phil Hooker): due ore senza arrivare alla missione, rapina al minimarket | IBTimes (Bloomberg)
 2026-12-08 | dia-28/c5 | Segreto | Cartolina di Liberty City nel motel (cap. 2), possibile indizio GTA 7 (teoria dei fan) | Dexerto
 2026-12-08 | dia-28/c6 | Segreto | QR code scansionabili col telefono di gioco | GGRecon
+2026-12-09 | dia-29/c1 | Trucco | Tunnel ferroviario a nord di Ambrosia per seminare 4 stelle (Kelly County) | KeenGamer
+2026-12-09 | dia-29/c2 | Segreto | Fucile Moreland 850 nel bagagliaio della polizia dopo l'evasione di Capri | KeenGamer
+2026-12-09 | dia-29/c3 | Trucco | La polizia non appare sulla minimappa durante le rapine | Games.gg
+2026-12-09 | dia-29/c4 | Curiosità | Profilo Psycho/Irredeemable: niente più resa, permanente | KeenGamer
+2026-12-09 | dia-29/c5 | Scoperta | Distretto tipo New York nel minigioco Street Trash III (Speclizer) | Notebookcheck
+2026-12-09 | dia-29/c6 | Segreto | Lucia chiede di spegnere la canzone di Kelly Rowland e Lil Wayne | The Loadout
