@@ -1,0 +1,12 @@
+ c1 10:00 FUGGI DAI 4 STELLE COL *TUNNEL*
+    ok: 18.7 s, 8 cenas
+ c2 12:00 NESSUNO TI DICE DEL *FUCILE* DI CAPRI
+    ok: 20.6 s, 9 cenas
+ c3 14:30 L'ERRORE CON LA *MINIMAPPA*
+    ok: 16.9 s, 8 cenas
+ c4 17:00 NON FARE MAI QUESTO: LA *RESA*
+    ok: 18.4 s, 9 cenas
+ c5 19:30 NESSUNO DOVEVA VEDERE QUESTA *CITTÀ*
+    ok: 20.3 s, 10 cenas
+ c6 22:00 NESSUNO TI DICE DEI GUSTI DI *LUCIA*
+    ok: 17.3 s, 9 cenas
