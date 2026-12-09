@@ -274,3 +274,43 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-09 | dia-29/c4 | Curiosità | Profilo Psycho/Irredeemable: niente più resa, permanente | KeenGamer
 2026-12-09 | dia-29/c5 | Scoperta | Distretto tipo New York nel minigioco Street Trash III (Speclizer) | Notebookcheck
 2026-12-09 | dia-29/c6 | Segreto | Lucia chiede di spegnere la canzone di Kelly Rowland e Lil Wayne | The Loadout
+2026-12-11 | tt-11/c1 | Trucco | Sei stelle: il bunker (TikTok) | TheGamer
+2026-12-11 | tt-11/c2 | Trucco | L'auto che ti consegna alla polizia (TikTok) | GTA Scoop
+2026-12-11 | tt-11/c3 | Segreto | I cecchini e l'UFO (TikTok) | GTA Scoop
+2026-12-11 | tt-11/c4 | Trucco | Non rubare vicino a Moses (TikTok) | Red Bull
+2026-12-11 | tt-11/c5 | Trucco | Randy paga 20.000$ (TikTok) | Red Bull
+2026-12-11 | tt-11/c6 | Segreto | Il fantasma della Route 628 (TikTok) | Vice City DB
+2026-12-11 | tt-11/c7 | Trucco | L'auto in panne (TikTok) | Red Bull
+2026-12-11 | tt-11/c8 | Segreto | Il segreto di Mandy (TikTok) | Vice City DB
+2026-12-12 | tt-12/c1 | Trucco | Il codice della cassaforte (TikTok) | Red Bull
+2026-12-12 | tt-12/c2 | Trucco | Pete il pilota (TikTok) | Red Bull
+2026-12-12 | tt-12/c3 | Segreto | La torre della TV (TikTok) | Vice City DB
+2026-12-12 | tt-12/c4 | Trucco | Le guardie alle spalle (TikTok) | Red Bull
+2026-12-12 | tt-12/c5 | Segreto | Il pitone del Pelican River (TikTok) | Vice City DB
+2026-12-12 | tt-12/c6 | Trucco | Soldi col Demolition Derby (TikTok) | Red Bull
+2026-12-12 | tt-12/c7 | Segreto | La stanza delle candele (TikTok) | Vice City DB
+2026-12-12 | tt-12/c8 | Trucco | Il magazzino Black Eagle (TikTok) | GTA Scoop
+2026-12-13 | tt-13/c1 | Trucco | L'orologio da 2 milioni (TikTok) | GTA Scoop
+2026-12-13 | tt-13/c2 | Segreto | Le voci nelle canne (TikTok) | Vice City DB
+2026-12-13 | tt-13/c3 | Segreto | Il laboratorio del granchio (TikTok) | GTA Scoop
+2026-12-13 | tt-13/c4 | Trucco | Caccia al cinghiale (TikTok) | Red Bull
+2026-12-13 | tt-13/c5 | Segreto | La scatola misteriosa (TikTok) | Vice City DB
+2026-12-13 | tt-13/c6 | Trucco | Il killer in macchina (TikTok) | Vice City DB
+2026-12-13 | tt-13/c7 | Segreto | Il carro armato gratis (TikTok) | Vice City DB
+2026-12-13 | tt-13/c8 | Segreto | Il massacro di Belpoint (TikTok) | GTA Scoop
+2026-12-14 | tt-14/c1 | Trucco | Il robot da 1.400$ (TikTok) | Vice City DB
+2026-12-14 | tt-14/c2 | Segreto | Il fenicottero pieno di droga (TikTok) | Vice City DB
+2026-12-14 | tt-14/c3 | Segreto | Il capanno del Mount Kalaga (TikTok) | GTA Scoop
+2026-12-14 | tt-14/c4 | Trucco | La cassetta della posta (TikTok) | Red Bull
+2026-12-14 | tt-14/c5 | Segreto | La sirena dell'Oceanarium (TikTok) | GTA Scoop
+2026-12-14 | tt-14/c6 | Trucco | Il cheat che ti blocca (TikTok) | Red Bull
+2026-12-14 | tt-14/c7 | Segreto | La fontana della giovinezza (TikTok) | Vice City DB
+2026-12-14 | tt-14/c8 | Segreto | La vasca di benzina (TikTok) | Vice City DB
+2026-12-15 | tt-15/c1 | Segreto | Il bunker di Freddie Gibbs (TikTok) | GTA Scoop
+2026-12-15 | tt-15/c2 | Segreto | Il camper con l'occhio (TikTok) | Vice City DB
+2026-12-15 | tt-15/c3 | Trucco | Il magazzino già ripulito (TikTok) | Red Bull
+2026-12-15 | tt-15/c4 | Trucco | Gli obiettivi della banca (TikTok) | Red Bull
+2026-12-15 | tt-15/c5 | Segreto | Il muro dei nomi (TikTok) | Vice City DB
+2026-12-15 | tt-15/c6 | Trucco | Le 22 banche di Leonida (TikTok) | Red Bull
+2026-12-15 | tt-15/c7 | Segreto | Il capodoglio sul fondale (TikTok) | Vice City DB
+2026-12-15 | tt-15/c8 | Segreto | La casa col nastro (TikTok) | GTA Scoop
