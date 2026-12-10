@@ -314,3 +314,9 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-15 | tt-15/c6 | Trucco | Le 22 banche di Leonida (TikTok) | Red Bull
 2026-12-15 | tt-15/c7 | Segreto | Il capodoglio sul fondale (TikTok) | Vice City DB
 2026-12-15 | tt-15/c8 | Segreto | La casa col nastro (TikTok) | GTA Scoop
+2026-12-10 | dia-30/c1 | Segreto | Messaggio nascosto nella radio CircoLoco (Rhythm of the Night, 1:48) | GamingBible
+2026-12-10 | dia-30/c2 | Trucco | Vice City: moto e vicoli meglio dell'auto da 3 stelle | KeenGamer
+2026-12-10 | dia-30/c3 | Trucco | Bancomat: 227/127 col verricello, camion esploso = soldi persi, 8 borse ~100k | KeenGamer
+2026-12-10 | dia-30/c4 | Scoperta | Fuga in bici dentro un camion (7 milioni di views su X) | Notebookcheck
+2026-12-10 | dia-30/c5 | Trucco | Arrendersi con R1/RB: cosa perdi se ti arrestano, BuckMe al sicuro | KeenGamer
+2026-12-10 | dia-30/c6 | Segreto | Mistero dei ragni di RDR2 a Capri e box di Brian | Dexerto
