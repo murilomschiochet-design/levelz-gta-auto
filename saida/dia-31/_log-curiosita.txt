@@ -1,0 +1,12 @@
+ c1 10:00 RAPINA SENZA SPARARE: LA *BIRRA*
+    ok: 20.2 s, 9 cenas
+ c2 12:00 NON VENDERE L'AUTO *RUBATA* COSÌ
+    ok: 19.6 s, 8 cenas
+ c3 14:30 L'ERRORE CON LA *BORSA* DEL BOTTINO
+    ok: 18.5 s, 8 cenas
+ c4 17:00 IL TRUCCO DEI *SOLDI INFINITI* È FINITO
+    ok: 18.2 s, 9 cenas
+ c5 19:30 NESSUNO HA CAPITO QUESTO *SEGRETO*
+    ok: 18.5 s, 8 cenas
+ c6 22:00 3 *TRUCCHI* CHE GTA 6 NON TI SPIEGA
+    ok: 18.7 s, 10 cenas
