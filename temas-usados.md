@@ -320,3 +320,9 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-10 | dia-30/c4 | Scoperta | Fuga in bici dentro un camion (7 milioni di views su X) | Notebookcheck
 2026-12-10 | dia-30/c5 | Trucco | Arrendersi con R1/RB: cosa perdi se ti arrestano, BuckMe al sicuro | KeenGamer
 2026-12-10 | dia-30/c6 | Segreto | Mistero dei ragni di RDR2 a Capri e box di Brian | Dexerto
+2026-12-11 | dia-31/c1 | Trucco | Rapina senza armi: bottiglie di birra, distruggi la registrazione CCTV | Beebom
+2026-12-11 | dia-31/c2 | Trucco | Vendere auto rubate: Moses senza tracker, Randy tracker avanzato | KeenGamer
+2026-12-11 | dia-31/c3 | Trucco | Azzera le stelle prima di consegnare la borsa, bagagliaio, confronta i prezzi dei ricettatori | KeenGamer
+2026-12-11 | dia-31/c4 | Scoperta | Glitch delle borse duplicate chiuso dopo 19 giorni (patch 8 dicembre) | The Loadout
+2026-12-11 | dia-31/c5 | Segreto | Indovinello di Vice City risolto da Memeio tra sottostazioni e cavi elettrici | VGC
+2026-12-11 | dia-31/c6 | Curiosità | Edifici blu scuro, jet ski, partner alla guida (tre dritte) | GGRecon
