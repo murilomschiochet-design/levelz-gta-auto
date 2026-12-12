@@ -326,3 +326,9 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-11 | dia-31/c4 | Scoperta | Glitch delle borse duplicate chiuso dopo 19 giorni (patch 8 dicembre) | The Loadout
 2026-12-11 | dia-31/c5 | Segreto | Indovinello di Vice City risolto da Memeio tra sottostazioni e cavi elettrici | VGC
 2026-12-11 | dia-31/c6 | Curiosità | Edifici blu scuro, jet ski, partner alla guida (tre dritte) | GGRecon
+2026-12-12 | dia-32/c1 | Trucco | Nascondersi nel retro di un furgone dopo la rapina (non sempre funziona) | Power Up Gaming
+2026-12-12 | dia-32/c2 | Scoperta | Sei stelle azzerate col portale di Vice City (streamer giapponese, carro armato) | Dexerto
+2026-12-12 | dia-32/c3 | Trucco | Non tornare sul luogo del crimine: area calda e inseguimento che riparte | KeenGamer
+2026-12-12 | dia-32/c4 | Trucco | La polizia ricorda auto, vestiti e arma: Pay and Spray, cambio d'abito, pistola via | KeenGamer
+2026-12-12 | dia-32/c5 | Segreto | Nave Platypus IV a Millport con Liberty City e 290428 (teoria GTA 4) | Dexerto
+2026-12-12 | dia-32/c6 | Segreto | Dipinto di Ayauhtéotl (Undead Nightmare) in un garage di Rialto Islands | KeenGamer
