@@ -1,0 +1,12 @@
+ c1 10:00 L'ERRORE DOPO LA *RAPINA*
+    ok: 18.2 s, 8 cenas
+ c2 12:00 IL TRUCCO DELLE *SEI STELLE*
+    ok: 20.4 s, 8 cenas
+ c3 14:30 L'ERRORE: TORNARE SUL *LUOGO*
+    ok: 18.3 s, 8 cenas
+ c4 17:00 LA POLIZIA TI RICONOSCE DA *TRE* COSE
+    ok: 17.2 s, 8 cenas
+ c5 19:30 NESSUNO HA CAPITO LA *NAVE*
+    ok: 20.0 s, 10 cenas
+ c6 22:00 IL QUADRO *INQUIETANTE* DI RIALTO
+    ok: 18.1 s, 8 cenas
