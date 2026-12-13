@@ -332,3 +332,9 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-12 | dia-32/c4 | Trucco | La polizia ricorda auto, vestiti e arma: Pay and Spray, cambio d'abito, pistola via | KeenGamer
 2026-12-12 | dia-32/c5 | Segreto | Nave Platypus IV a Millport con Liberty City e 290428 (teoria GTA 4) | Dexerto
 2026-12-12 | dia-32/c6 | Segreto | Dipinto di Ayauhtéotl (Undead Nightmare) in un garage di Rialto Islands | KeenGamer
+2026-12-13 | dia-33/c1 | Trucco | Lombank di Ocean Beach: furgone, caveau con la guardia, esplosivi bruciano soldi, non tornare in banca | KeenGamer
+2026-12-13 | dia-33/c2 | Scoperta | Nuovo glitch dopo la patch dell'8 dicembre: gara di droni, quasi invisibile alla polizia | Game Rant
+2026-12-13 | dia-33/c3 | Trucco | Gioielleria Marshal's: allarme prima della porta, registratore, vetrine viste dai passanti | Game Rant
+2026-12-13 | dia-33/c4 | Trucco | Sei stelle in quasi 20 minuti, agente attaccato = 3 stelle, Jason e Lucia separati | Red Bull
+2026-12-13 | dia-33/c5 | Segreto | DeLorean di Ritorno al futuro nella villa di Leonard County | Khel Now
+2026-12-13 | dia-33/c6 | Segreto | Garage gratis a La Perla con la Growler rosa di Vanessa (portatile e codice) | GameGPU

@@ -1,0 +1,335 @@
+{
+ "dia": 33,
+ "data": "2026-12-13",
+ "formato": "curiosita",
+ "shorts": [
+  {
+   "id": "c1",
+   "hora": "10:00",
+   "curiosita": true,
+   "tag": "Trucco",
+   "titulo": "L'errore alla Lombank",
+   "gancho": "L'ERRORE DA NON FARE ALLA *LOMBANK*",
+   "texto": "Attenzione: non fare questo errore quando rapini la Lombank! Segui il furgone blindato finché si ferma davanti alla banca, poi aspetta che la guardia apra il caveau. Prendi prima il carrello dei contanti. Gli esplosivi sulla cassaforte dell'ufficio possono distruggere parte dei soldi. E non tornare in banca mentre la polizia indaga. Alla sede sud puoi arrivare a duecentomila dollari. Scrivi nei commenti quante banche hai già rapinato.",
+   "cenas": [
+    {
+     "de": "Attenzione non fare",
+     "cena": "20261120-212326-064"
+    },
+    {
+     "de": "Segui il furgone blindato",
+     "cena": "20261120-212326-127"
+    },
+    {
+     "de": "poi aspetta che la guardia",
+     "cena": "20261120-212326-114"
+    },
+    {
+     "de": "Prendi prima il carrello",
+     "cena": "20261120-212326-105"
+    },
+    {
+     "de": "Gli esplosivi sulla cassaforte",
+     "cena": "20261123-000618-061"
+    },
+    {
+     "de": "E non tornare in banca",
+     "cena": "20261120-212326-115"
+    },
+    {
+     "de": "Alla sede sud",
+     "cena": "20261120-212326-116"
+    },
+    {
+     "de": "Scrivi nei commenti",
+     "cena": "20261120-212326-108"
+    }
+   ],
+   "titulo_yt": "GTA 6: l'errore da NON fare quando rapini la Lombank 🏦 #Shorts",
+   "descricao": "Come rapinare la Lombank di Ocean Beach in GTA 6: caveau, carrello dei contanti e gli errori da evitare. Fonte: KeenGamer.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Quante banche hai già rapinato? 🏦 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://www.keengamer.com/articles/guides/gta-6-best-way-to-rob-lombank-in-ocean-beach/"
+  },
+  {
+   "id": "c2",
+   "hora": "12:00",
+   "curiosita": true,
+   "tag": "Scoperta",
+   "titulo": "Il nuovo glitch dopo la patch",
+   "gancho": "NESSUNO SE L'ASPETTAVA: NUOVO *GLITCH*",
+   "texto": "Nessuno se lo aspettava: dopo la patch dell'otto dicembre è già uscito un nuovo glitch! Uno youtuber provoca un personaggio vicino alla gara di droni, avvia la gara un attimo prima dell'attacco, e diventa quasi invisibile alla polizia. Ma attenzione: niente telefono e niente marcatori sulla mappa. Per uscire basta riparare l'auto in una stazione di servizio. Rockstar sistema tutto ogni settimana, quindi durerà poco. Metti like se lo provi.",
+   "cenas": [
+    {
+     "de": "Nessuno se lo aspettava",
+     "cena": "20261123-000618-060"
+    },
+    {
+     "de": "Uno youtuber provoca",
+     "cena": "20261123-000618-067"
+    },
+    {
+     "de": "avvia la gara",
+     "cena": "20261122-230202-078"
+    },
+    {
+     "de": "e diventa quasi invisibile",
+     "cena": "20261122-230202-080"
+    },
+    {
+     "de": "Ma attenzione niente telefono",
+     "cena": "20261120-212326-062"
+    },
+    {
+     "de": "e niente marcatori",
+     "cena": "20261120-212326-140"
+    },
+    {
+     "de": "Per uscire basta riparare",
+     "cena": "20261120-212326-131"
+    },
+    {
+     "de": "Rockstar sistema tutto",
+     "cena": "20261120-212326-141"
+    },
+    {
+     "de": "Metti like se",
+     "cena": "20261120-212326-143"
+    }
+   ],
+   "titulo_yt": "GTA 6: nuovo glitch dopo la patch, la polizia non ti vede 😱 #Shorts",
+   "descricao": "Un nuovo glitch rende quasi invisibili alla polizia dopo la patch dell'8 dicembre. Probabilmente verrà corretto presto. Fonte: Game Rant.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Lo hai già provato? 😱 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://gamerant.com/gta-6-money-glitch-god-mode/"
+  },
+  {
+   "id": "c3",
+   "hora": "14:30",
+   "curiosita": true,
+   "tag": "Trucco",
+   "titulo": "Errore alla gioielleria",
+   "gancho": "NON FARE *MAI* QUESTO ALLA GIOIELLERIA",
+   "texto": "Non fare MAI questo errore quando rapini una gioielleria! Se forzi la porta sul retro prima di spegnere l'allarme, la polizia arriva subito. Prima spegni l'allarme, poi distruggi il registratore delle telecamere vicino alla cassaforte. E non svuotare le vetrine davanti a tutti: i passanti ti vedono e chiamano gli agenti. Alla Marshal's si prendono fino a ventimila dollari. Salvalo, ti servirà alla prossima rapina.",
+   "cenas": [
+    {
+     "de": "Non fare MAI",
+     "cena": "20261120-212326-075"
+    },
+    {
+     "de": "Se forzi la porta",
+     "cena": "20261120-212326-077"
+    },
+    {
+     "de": "la polizia arriva subito",
+     "cena": "20261120-212326-063"
+    },
+    {
+     "de": "Prima spegni lallarme",
+     "cena": "20261120-212326-087"
+    },
+    {
+     "de": "poi distruggi il registratore",
+     "cena": "20261120-212326-086"
+    },
+    {
+     "de": "E non svuotare le vetrine",
+     "cena": "20261120-212326-078"
+    },
+    {
+     "de": "i passanti ti vedono",
+     "cena": "20261120-212326-079"
+    },
+    {
+     "de": "Alla Marshals si prendono",
+     "cena": "20261120-212326-076"
+    },
+    {
+     "de": "Salvalo ti servirà",
+     "cena": "20261120-212326-081"
+    }
+   ],
+   "titulo_yt": "GTA 6: l'errore da NON fare nelle gioiellerie 💎 #Shorts",
+   "descricao": "Come rapinare la gioielleria Marshal's in GTA 6 senza far scattare la polizia. Fonte: Game Rant.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Salvalo per la prossima rapina! 💎 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://gamerant.com/gta-6-marshals-jewelry-safe-code-robbery/"
+  },
+  {
+   "id": "c4",
+   "hora": "17:00",
+   "curiosita": true,
+   "tag": "Trucco",
+   "titulo": "Sei stelle e polizia",
+   "gancho": "QUANTO CI VUOLE PER LE *SEI STELLE*",
+   "texto": "Fermati: sai quanto ci vuole per arrivare a sei stelle? Quasi venti minuti di inseguimento! Ma se attacchi un agente, ne prendi tre subito. Ricorda: senza testimoni, telecamere o allarmi, la polizia non parte. Prima di continuare, seguimi: ogni giorno un trucco nuovo di GTA 6. Per scappare, separa Jason e Lucia. Ma attenzione: se uno dei due viene preso, è comunque arresto per tutti.",
+   "cenas": [
+    {
+     "de": "Fermati sai quanto",
+     "cena": "20261120-212326-066"
+    },
+    {
+     "de": "Quasi venti minuti",
+     "cena": "20261122-230202-236"
+    },
+    {
+     "de": "Ma se attacchi un agente",
+     "cena": "20261120-212326-069"
+    },
+    {
+     "de": "Ricorda senza testimoni",
+     "cena": "20261120-212326-070"
+    },
+    {
+     "de": "Prima di continuare seguimi",
+     "cena": "20261122-230202-232"
+    },
+    {
+     "de": "Per scappare separa Jason",
+     "cena": "20261122-230202-209"
+    },
+    {
+     "de": "Ma attenzione se uno",
+     "cena": "20261120-212326-071"
+    },
+    {
+     "de": "è comunque arresto",
+     "cena": "20261120-212326-074"
+    }
+   ],
+   "titulo_yt": "GTA 6: quanto ci vuole per le SEI STELLE? 🚔 #Shorts",
+   "descricao": "Come funziona il sistema di ricercato di GTA 6: sei stelle, testimoni e come scappare. Fonte: Red Bull.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Quante stelle hai raggiunto? 🚔 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://www.redbull.com/gb-en/fahndungssystem-erklaert-gta-6"
+  },
+  {
+   "id": "c5",
+   "hora": "19:30",
+   "curiosita": true,
+   "tag": "Segreto",
+   "titulo": "La DeLorean nascosta",
+   "gancho": "LA *DELOREAN* NASCOSTA IN GTA 6",
+   "texto": "Nessuno ti dice che in GTA 6 esiste la DeLorean di Ritorno al futuro! Si trova in una villa in cima alla contea di Leonard, vicino a Vice Beach, e non appare mai per strada. Non ci sono guardie: basta uno Slim Jim per aprirla e portarla via. La targa è un omaggio al condensatore di flusso del film. Mandalo all'amico che adora Ritorno al futuro.",
+   "cenas": [
+    {
+     "de": "Nessuno ti dice",
+     "cena": "20261123-000618-166"
+    },
+    {
+     "de": "Si trova in una villa",
+     "cena": "20261123-000618-163"
+    },
+    {
+     "de": "vicino a Vice Beach",
+     "cena": "20261123-000618-198"
+    },
+    {
+     "de": "Non ci sono guardie",
+     "cena": "20261123-000618-184"
+    },
+    {
+     "de": "basta uno Slim Jim",
+     "cena": "20261120-212326-133"
+    },
+    {
+     "de": "La targa è un omaggio",
+     "cena": "20261120-212326-139"
+    },
+    {
+     "de": "Mandalo allamico che",
+     "cena": "20261123-000618-179"
+    }
+   ],
+   "titulo_yt": "GTA 6: la DeLorean di Ritorno al futuro nascosta in una villa ⚡ #Shorts",
+   "descricao": "Dove trovare la DeLorean di Ritorno al futuro in GTA 6, in una villa di Leonard County. Fonte: Khel Now.",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Ritorno al futuro in GTA 6! ⚡ #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://khelnow.com/gaming/gta-6-delorean-back-to-the-future-easter-egg-202612"
+  },
+  {
+   "id": "c6",
+   "hora": "22:00",
+   "curiosita": true,
+   "tag": "Segreto",
+   "titulo": "Il garage gratis con la Growler rosa",
+   "gancho": "IL GARAGE *SEGRETO* CON LA GROWLER ROSA",
+   "texto": "Nessuno ha capito perché in GTA 6 c'è un garage gratis con una Growler rosa! Parti dal portatile nell'appartamento: la password è nascosta negli indizi di casa. Poi un messaggio ti dà il codice del garage a La Perla, vicino a Auntie's Place. Dentro c'è la Growler rosa di Vanessa, che vale ventimila dollari se la vendi. Ma non aspettare troppo: si può perdere. Qual è l'auto più strana che hai trovato?",
+   "cenas": [
+    {
+     "de": "Nessuno ha capito perché",
+     "cena": "20261122-230202-045"
+    },
+    {
+     "de": "Parti dal portatile",
+     "cena": "20261121-222939-228"
+    },
+    {
+     "de": "la password è nascosta",
+     "cena": "20261121-222939-231"
+    },
+    {
+     "de": "Poi un messaggio ti dà",
+     "cena": "20261120-212326-061"
+    },
+    {
+     "de": "vicino a Auntie's Place",
+     "cena": "20261120-212326-142"
+    },
+    {
+     "de": "Dentro cè la Growler",
+     "cena": "20261122-230202-043"
+    },
+    {
+     "de": "Ma non aspettare troppo",
+     "cena": "20261122-230202-044"
+    },
+    {
+     "de": "Qual è lauto più",
+     "cena": "20261122-230202-041"
+    }
+   ],
+   "titulo_yt": "GTA 6: il garage segreto gratis con la Growler rosa 🩷 #Shorts",
+   "descricao": "Come sbloccare il garage gratuito di La Perla con la Growler rosa di Vanessa in GTA 6. Fonte: GameGPU (da Generación Xbox).",
+   "hashtags": [
+    "#gta6",
+    "#gta6italia",
+    "#gtavi",
+    "#gaming",
+    "#videogiochi"
+   ],
+   "legenda": "Qual è l'auto più strana che hai trovato? 🩷 #gta6 #gta6italia #gaming #videogiochi #gtavi",
+   "fonte": "https://en.gamegpu.com/news/igry/igroki-obnaruzhili-v-gta-6-sekretnyj-rozovyj-sportkar-i-besplatnyj-garazh-v-rajone-la-perla"
+  }
+ ]
+}
