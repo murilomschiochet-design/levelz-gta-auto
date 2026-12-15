@@ -338,3 +338,9 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-13 | dia-33/c4 | Trucco | Sei stelle in quasi 20 minuti, agente attaccato = 3 stelle, Jason e Lucia separati | Red Bull
 2026-12-13 | dia-33/c5 | Segreto | DeLorean di Ritorno al futuro nella villa di Leonard County | Khel Now
 2026-12-13 | dia-33/c6 | Segreto | Garage gratis a La Perla con la Growler rosa di Vanessa (portatile e codice) | GameGPU
+2026-12-15 | dia-34/c1 | Trucco | Polizia complice nei nascondigli delle gang (segnalato dai giocatori, porte possono restare chiuse) | GamePro
+2026-12-15 | dia-34/c2 | Trucco | Nasconditi in cespuglio o sul fondo del mare, cambia vestiti | The Tab
+2026-12-15 | dia-34/c3 | Segreto | Pentagramma in una casa di Capri (stordisci un passante) | The Loadout
+2026-12-15 | dia-34/c4 | Curiosità | La polizia di Capri giudica dai vestiti, tatuaggi, boutique | GameGPU
+2026-12-15 | dia-34/c5 | Scoperta | YouTuber segue la polizia di Capri: calma coi piccoli crimini, squadre per le banche | Dexerto
+2026-12-15 | dia-34/c6 | Segreto | Chihuahua con giocattolo di Arthur Morgan al minigolf | The Loadout
