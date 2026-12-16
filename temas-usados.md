@@ -350,3 +350,43 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-16 | dia-35/c4 | Trucco | Nuovo glitch dello scambio borsa Jason/Lucia dopo la patch | ComicBook
 2026-12-16 | dia-35/c5 | Segreto | Stanza rituale della cabina di Lake Tallaloko (codice 7304) | Vice
 2026-12-16 | dia-35/c6 | Segreto | NPC che ricordano le risse, cani e moralità, sigaretta e covo | Complex
+2026-12-16 | tt-16/c1 | Segreto | Svuota il lago (TikTok) | GameSight Wiki
+2026-12-16 | tt-16/c2 | Trucco | Buttati dal ponte (TikTok) | Game Checklists
+2026-12-16 | tt-16/c3 | Segreto | Il tunnel che ruggisce (TikTok) | GameSight Wiki
+2026-12-16 | tt-16/c4 | Trucco | Le munizioni separate (TikTok) | GTA Zone
+2026-12-16 | tt-16/c5 | Segreto | L'auto della cocaina (TikTok) | GamingBible
+2026-12-16 | tt-16/c6 | Segreto | L'ascensore di Pennywise (TikTok) | Grand Heists
+2026-12-16 | tt-16/c7 | Trucco | Il silenziatore (TikTok) | GTA Zone
+2026-12-16 | tt-16/c8 | Segreto | La porta di bronzo (TikTok) | GameSight Wiki
+2026-12-17 | tt-17/c1 | Segreto | L'auto invisibile (TikTok) | TheGamer
+2026-12-17 | tt-17/c2 | Trucco | Il lavoro di Shirley (TikTok) | Game Checklists
+2026-12-17 | tt-17/c3 | Segreto | Il cerchio di pietre (TikTok) | GameSight Wiki
+2026-12-17 | tt-17/c4 | Trucco | Niente replay (TikTok) | Game Checklists
+2026-12-17 | tt-17/c5 | Trucco | Il granchio da 20.000$ (TikTok) | GameSight Wiki
+2026-12-17 | tt-17/c6 | Segreto | La fattoria dei gatti (TikTok) | Vice
+2026-12-17 | tt-17/c7 | Segreto | La capsula del 1963 (TikTok) | GameSight Wiki
+2026-12-17 | tt-17/c8 | Segreto | Il laboratorio sott'acqua (TikTok) | PlayStation LifeStyle
+2026-12-18 | tt-18/c1 | Segreto | La bici di Kayla (TikTok) | GameSight Wiki
+2026-12-18 | tt-18/c2 | Trucco | La mancia all'autista (TikTok) | GTA Zone
+2026-12-18 | tt-18/c3 | Segreto | L'alligatore mutante (TikTok) | GameSight Wiki
+2026-12-18 | tt-18/c4 | Trucco | Il taser e la stamina (TikTok) | Game Checklists
+2026-12-18 | tt-18/c5 | Segreto | Il falò che apre il garage (TikTok) | GameSight Wiki
+2026-12-18 | tt-18/c6 | Segreto | L'auto dei Ghostbusters (TikTok) | Grand Heists
+2026-12-18 | tt-18/c7 | Curiosità | La psicosi da GTA (TikTok) | Complex
+2026-12-18 | tt-18/c8 | Segreto | I meteoriti (TikTok) | GameSight Wiki
+2026-12-19 | tt-19/c1 | Segreto | La voce nella miniera (TikTok) | GameSight Wiki
+2026-12-19 | tt-19/c2 | Trucco | Nuota più veloce (TikTok) | GTA Zone
+2026-12-19 | tt-19/c3 | Segreto | L'auto di Christine (TikTok) | Grand Heists
+2026-12-19 | tt-19/c4 | Trucco | La portiera in faccia (TikTok) | GTA Zone
+2026-12-19 | tt-19/c5 | Trucco | Pesca per il Focus (TikTok) | Game Checklists
+2026-12-19 | tt-19/c6 | Segreto | Rapito dagli alieni (TikTok) | Grand Heists
+2026-12-19 | tt-19/c7 | Segreto | La strada sotto il mare (TikTok) | Notebookcheck
+2026-12-19 | tt-19/c8 | Segreto | Le Backrooms (TikTok) | Grand Heists
+2026-12-20 | tt-20/c1 | Trucco | Il partner vende per te (TikTok) | GTA Zone
+2026-12-20 | tt-20/c2 | Segreto | Il libro di Liberty City (TikTok) | Leonidaverse
+2026-12-20 | tt-20/c3 | Trucco | Non uccidere (TikTok) | Game Checklists
+2026-12-20 | tt-20/c4 | Segreto | I sigari di Big Smoke (TikTok) | Grand Heists
+2026-12-20 | tt-20/c5 | Trucco | Chiama Joey (TikTok) | Game Checklists
+2026-12-20 | tt-20/c6 | Segreto | Say Sorry, Be Vice (TikTok) | Grand Heists
+2026-12-20 | tt-20/c7 | Segreto | Gli adesivi dell'Area 69 (TikTok) | Grand Heists
+2026-12-20 | tt-20/c8 | Segreto | La scelta del Bigfoot (TikTok) | GameSight Wiki
