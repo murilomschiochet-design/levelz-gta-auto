@@ -1,9 +1,10 @@
 # 3) A cada 15 min (08:00–21:45 Roma no inverno; o GitHub às vezes atrasa): publica no Instagram os Reels já preparados cujo horário chegou.
 name: 3 - Instagram (publicar na hora)
 
+# DESLIGADO em 16/12 (pedido do Murilo): sem horário automático. Para religar, volte o bloco schedule abaixo.
 on:
-  schedule:
-    - cron: "*/15 7-20 * * *"
+  # schedule:
+  #   - cron: "*/15 7-20 * * *"
   workflow_dispatch:
 
 permissions:

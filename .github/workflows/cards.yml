@@ -90,6 +90,8 @@ jobs:
         continue-on-error: true
         run: python gameplay.py conferir ${{ steps.dia.outputs.dia }}
       - name: Instagram (sobe os Reels sem publicar; publica na hora certa o workflow 3-instagram)
+        # DESLIGADO em 16/12 (pedido do Murilo: 6 seguidores após 170 reels). Para religar: variável do repo IG_LEVELZ=1
+        if: vars.IG_LEVELZ == '1'
         continue-on-error: true
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
