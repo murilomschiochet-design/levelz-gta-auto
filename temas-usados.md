@@ -344,3 +344,9 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-15 | dia-34/c4 | Curiosità | La polizia di Capri giudica dai vestiti, tatuaggi, boutique | GameGPU
 2026-12-15 | dia-34/c5 | Scoperta | YouTuber segue la polizia di Capri: calma coi piccoli crimini, squadre per le banche | Dexerto
 2026-12-15 | dia-34/c6 | Segreto | Chihuahua con giocattolo di Arthur Morgan al minigolf | The Loadout
+2026-12-16 | dia-35/c1 | Scoperta | Letame spruzzato nel negozio: rapina senza stelle (5M views su X) | Dexerto
+2026-12-16 | dia-35/c2 | Trucco | Fuga da cinque stelle nuotando sott'acqua, cambio vestiti e occhiali | PlayStation LifeStyle
+2026-12-16 | dia-35/c3 | Trucco | Vestiti usa e getta: minaccia il cassiere, scarta dalla ruota degli oggetti | Game Rant
+2026-12-16 | dia-35/c4 | Trucco | Nuovo glitch dello scambio borsa Jason/Lucia dopo la patch | ComicBook
+2026-12-16 | dia-35/c5 | Segreto | Stanza rituale della cabina di Lake Tallaloko (codice 7304) | Vice
+2026-12-16 | dia-35/c6 | Segreto | NPC che ricordano le risse, cani e moralità, sigaretta e covo | Complex
