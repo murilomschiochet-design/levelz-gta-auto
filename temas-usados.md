@@ -390,3 +390,9 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-20 | tt-20/c6 | Segreto | Say Sorry, Be Vice (TikTok) | Grand Heists
 2026-12-20 | tt-20/c7 | Segreto | Gli adesivi dell'Area 69 (TikTok) | Grand Heists
 2026-12-20 | tt-20/c8 | Segreto | La scelta del Bigfoot (TikTok) | GameSight Wiki
+2026-12-17 | dia-36/c1 | Scoperta | Auto arrugginita con 3 pacchi di cocaina a Cottonmouth Marsh (Tyrone 3.600, Yasmani 2.400) | Power Up Gaming
+2026-12-17 | dia-36/c2 | Trucco | Camion di Port Gellhorn: casse di bottino che si riempiono di nuovo (Scooter Bros) | Power Up Gaming
+2026-12-17 | dia-36/c3 | Segreto | Hermes cubana di Vice City in un container al porto di Draper Island | RockstarINTEL
+2026-12-17 | dia-36/c4 | Trucco | Glitch corretti dalla patch dell'8 dicembre (borse, prima persona col telefono) | Power Up Gaming
+2026-12-17 | dia-36/c5 | Trucco | Reflex rubata a un passante, resta nell'inventario | Game Rant
+2026-12-17 | dia-36/c6 | Segreto | Strada sommersa oltre le paludi e messaggio nascosto della radio (secondo i giocatori) | Notebookcheck
