@@ -1,0 +1,12 @@
+ c1 10:00 NON RUBARE IL *CACCIA* COSÌ
+    ok: 21.0 s, 10 cenas
+ c2 12:00 NESSUNO TI DICE IL *PREMIO* SEGRETO
+    ok: 18.1 s, 8 cenas
+ c3 14:30 NON SPACCARE I *FINESTRINI*
+    ok: 20.5 s, 8 cenas
+ c4 17:00 L'AUTO CHE *GUIDA DA SOLA*
+    ok: 24.1 s, 10 cenas
+ c5 19:30 NESSUNO SPIEGA LE *STELLE*
+    ok: 21.6 s, 10 cenas
+ c6 22:00 L'ERRORE DOPO LA *RAPINA*
+    ok: 17.9 s, 9 cenas
