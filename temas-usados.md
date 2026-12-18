@@ -396,3 +396,9 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-17 | dia-36/c4 | Trucco | Glitch corretti dalla patch dell'8 dicembre (borse, prima persona col telefono) | Power Up Gaming
 2026-12-17 | dia-36/c5 | Trucco | Reflex rubata a un passante, resta nell'inventario | Game Rant
 2026-12-17 | dia-36/c6 | Segreto | Strada sommersa oltre le paludi e messaggio nascosto della radio (secondo i giocatori) | Notebookcheck
+2026-12-18 | dia-37/c1 | Trucco | Caccia di Mile Zero (Goose Key): salto recinzione o elicottero, cinque stelle e missili | KeenGamer
+2026-12-18 | dia-37/c2 | Segreto | Premio del portale di Vice City: camicia hawaiana di Tommy e chopper (Memeio) | Kotaku
+2026-12-18 | dia-37/c3 | Trucco | Auto di lusso col localizzatore rosso: scansiona con WAiNK, finestrino rotto = allarme | Notebookcheck
+2026-12-18 | dia-37/c4 | Scoperta | Combinazione tasti: l'auto guida da sola dopo essere scesi | Notebookcheck
+2026-12-18 | dia-37/c5 | Curiosità | Significato stelle bianca bordo nero / piena / rossa e marcatore Hot | Notebookcheck
+2026-12-18 | dia-37/c6 | Trucco | Non tenere l'auto della fuga: abbandona o officina di verniciatura | Notebookcheck
