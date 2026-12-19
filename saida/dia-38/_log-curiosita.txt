@@ -1,0 +1,12 @@
+ c1 10:00 ATTENZIONE: SOLDI *RADDOPPIATI*
+    ok: 23.9 s, 10 cenas
+ c2 12:00 NESSUNO TI DICE DEL *MAGAZZINO*
+    ok: 22.5 s, 10 cenas
+ c3 14:30 FERMATI: SEI *STELLE* AZZERATE
+    ok: 24.6 s, 11 cenas
+ c4 17:00 IL TELETRASPORTO CHE CANCELLA LE *STELLE*
+    ok: 22.6 s, 9 cenas
+ c5 19:30 NESSUNO TI DICE DELL'*ARCADE*
+    ok: 22.7 s, 10 cenas
+ c6 22:00 SI DICE: MAPPA *NASCOSTA*
+    ok: 22.9 s, 10 cenas
