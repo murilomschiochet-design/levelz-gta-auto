@@ -402,3 +402,9 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-18 | dia-37/c4 | Scoperta | Combinazione tasti: l'auto guida da sola dopo essere scesi | Notebookcheck
 2026-12-18 | dia-37/c5 | Curiosità | Significato stelle bianca bordo nero / piena / rossa e marcatore Hot | Notebookcheck
 2026-12-18 | dia-37/c6 | Trucco | Non tenere l'auto della fuga: abbandona o officina di verniciatura | Notebookcheck
+2026-12-19 | dia-38/c1 | Scoperta | Trucco della scala: borsa raddoppiata (video su X, Compound Vice-Dale) | Game Rant
+2026-12-19 | dia-38/c2 | Segreto | Magazzino segreto con armi a Bluegrass (cambio Jason/Lucia al portone blu) | Game Rant
+2026-12-19 | dia-38/c3 | Trucco | Bunker del presidente a Grassrivers azzera le sei stelle | Game Rant
+2026-12-19 | dia-38/c4 | Trucco | Teletrasporto nelle fogne di Gloriana Key azzera le sei stelle (WAiNK, No Flusher Movement) | Game Rant
+2026-12-19 | dia-38/c5 | Segreto | Arcade di Electric Fang Tattoo: tatuaggio farfalla e maglietta Stock 305 | PlayStation LifeStyle
+2026-12-19 | dia-38/c6 | Rumor | Indizi di mappa tagliata: Abismo Key City, Sundown Beach, Cape Enos | Screen Rant
