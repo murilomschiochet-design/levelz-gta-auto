@@ -1,0 +1,12 @@
+ c1 10:00 NON VENDERE LE BANCONOTE *SEGNATE*
+    ok: 20.5 s, 8 cenas
+ c2 12:00 3 ERRORI COL FURGONE *BLINDATO*
+    ok: 24.0 s, 11 cenas
+ c3 14:30 NON ROMPERE IL *FINESTRINO*
+    ok: 19.7 s, 9 cenas
+ c4 17:00 IL FURGONE PAGA *POCHISSIMO*
+    ok: 21.4 s, 9 cenas
+ c5 19:30 NESSUNO TI DICE DELLA *NEVE*
+    ok: 20.0 s, 9 cenas
+ c6 22:00 LA RADIO PARLA GIÀ DI *FESTE*
+    ok: 22.1 s, 9 cenas
