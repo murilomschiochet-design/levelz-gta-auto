@@ -408,3 +408,9 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-19 | dia-38/c4 | Trucco | Teletrasporto nelle fogne di Gloriana Key azzera le sei stelle (WAiNK, No Flusher Movement) | Game Rant
 2026-12-19 | dia-38/c5 | Segreto | Arcade di Electric Fang Tattoo: tatuaggio farfalla e maglietta Stock 305 | PlayStation LifeStyle
 2026-12-19 | dia-38/c6 | Rumor | Indizi di mappa tagliata: Abismo Key City, Sundown Beach, Cape Enos | Screen Rant
+2026-12-20 | dia-39/c1 | Trucco | Banconote segnate: i ricettatori le rifiutano senza Dye Pack Jammer (Credit Check) | KeenGamer
+2026-12-20 | dia-39/c2 | Trucco | 3 errori col furgone blindato: auto registrata sequestrata, auto davanti, giubbotto | KeenGamer
+2026-12-20 | dia-39/c3 | Trucco | Non rompere il finestrino: allarme; scassinare/asta/clonare chiave, scansiona localizzatore | Notebookcheck
+2026-12-20 | dia-39/c4 | Trucco | Furgone in strada paga poco, caveau 65-205k, dritta Yasmani 10.000$, 4 stelle | KeenGamer
+2026-12-20 | dia-39/c5 | Segreto | Neve nei file di GTA 6 riattivata dal modder Nima (non ufficiale) | Dexerto
+2026-12-20 | dia-39/c6 | Segreto | Pubblicità festiva Uncle Jack's Liquor su radio WKTT (evento Natale non confermato) | Push Square
