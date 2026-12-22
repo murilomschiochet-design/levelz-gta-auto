@@ -1,0 +1,43 @@
+# 22/12: "storie narrate" (gameplay narrada, 1–2 por dia) no YouTube @levelz_it.
+# Rodar à mão: Actions > "Historias - subir agendado" > Run workflow. Não sobe duas vezes (historias/enviados.json).
+name: Historias - subir agendado
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: historias
+  cancel-in-progress: false
+
+jobs:
+  subir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Subir as historias agendadas
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          set -o pipefail
+          python yt_historias.py 2>&1 | tee historias/_log-subir.txt
+      - name: Guardar o registro
+        if: always()
+        run: |
+          git config user.name "levelz-robo"
+          git config user.email "levelz-robo@users.noreply.github.com"
+          git add historias/enviados.json historias/_log-subir.txt 2>/dev/null || true
+          git commit -m "historias: registro do envio" || echo "nada novo"
+          git pull --rebase -q && git push
