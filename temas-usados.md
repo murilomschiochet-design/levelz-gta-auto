@@ -414,3 +414,9 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-20 | dia-39/c4 | Trucco | Furgone in strada paga poco, caveau 65-205k, dritta Yasmani 10.000$, 4 stelle | KeenGamer
 2026-12-20 | dia-39/c5 | Segreto | Neve nei file di GTA 6 riattivata dal modder Nima (non ufficiale) | Dexerto
 2026-12-20 | dia-39/c6 | Segreto | Pubblicità festiva Uncle Jack's Liquor su radio WKTT (evento Natale non confermato) | Push Square
+2026-12-22 | dia-40/c1 | Scoperta | Aereo di linea schiantato contro covo di gang: nessuna ondata di polizia, bottino sopravvive | Game Rant
+2026-12-22 | dia-40/c2 | Segreto | Grotti Cheetah '95 senza murales: Ocean Beach, salvataggio manuale, Pay and Spray 32.750$ | Power Up Gaming
+2026-12-22 | dia-40/c3 | Trucco | Caveau: allarme parte appena entri, entrata dal retro, maschera, partner via, cambio vestiti | AltChar
+2026-12-22 | dia-40/c4 | Trucco | Gare di strada: resta dietro e accelera alla fine (rubber banding) | Notebookcheck
+2026-12-22 | dia-40/c5 | Segreto | Torre di Manifest Canyon: telefonata misteriosa forzando la capanna (senza spoiler) | PlayStation LifeStyle
+2026-12-22 | dia-40/c6 | Trucco | Covo di gang svuotato con cecchino silenziato e barile esplosivo | Game Rant
