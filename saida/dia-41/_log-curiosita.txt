@@ -1,0 +1,8 @@
+ c1 12:00 HA SVUOTATO LA *STAZIONE DI POLIZIA*
+    ok: 25.2 s, 11 cenas
+ c2 15:00 IL *GRILLETTO* A METÀ DI GTA 6
+    ok: 22.6 s, 11 cenas
+ c3 18:00 IL *TUNNEL SEGRETO* DELLA PRIGIONE
+    ok: 21.9 s, 9 cenas
+ c4 21:00 NON APRIRE QUESTO *CAMION*
+    ok: 22.8 s, 10 cenas
