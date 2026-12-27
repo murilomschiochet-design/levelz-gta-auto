@@ -424,3 +424,15 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-27 | dia-41/c2 | Trucco | Mira con una mano: grilletto a metà, non con i fucili (Reddit) | Game Rant
 2026-12-27 | dia-41/c3 | Segreto | Tunnel della Leonida State Prison, pistola unica, codice 120113, garage a ovest di Ambrosia | Gfinity
 2026-12-27 | dia-41/c4 | Segreto | Tigre nel camion, alligatore Gary col cappello, donna e pitone a Gullet Marsh (Reddit) | GAMINGbible
+2026-12-28 | tt-128/c1 | Scoperta | La polizia ignora le gang (TikTok) | GamesRadar
+2026-12-28 | tt-128/c2 | Segreto | Ruba la barca di Rudolph (TikTok) | Vice
+2026-12-28 | tt-128/c3 | Trucco | Bottino infinito a Port Gellhorn (TikTok) | Notebookcheck
+2026-12-28 | tt-128/c4 | Segreto | Il cappello di Cal (TikTok) | Game Rant
+2026-12-29 | tt-129/c1 | Mistero | La voragine di Andrew (TikTok) | GAMINGbible
+2026-12-29 | tt-129/c2 | Mistero | Le scritte del Vault (TikTok) | GAMINGbible
+2026-12-29 | tt-129/c3 | Segreto | Il container dei manichini (TikTok) | GAMINGbible
+2026-12-29 | tt-129/c4 | Segreto | Gli occhiali dello yacht (TikTok) | GAMINGbible
+2026-12-30 | tt-130/c1 | Mistero | La telefonata della torre (TikTok) | KeenGamer
+2026-12-30 | tt-130/c2 | Segreto | Dolores protegge qualcosa (TikTok) | GAMINGbible
+2026-12-30 | tt-130/c3 | Segreto | L'auto di Jurassic Park (TikTok) | KeenGamer
+2026-12-30 | tt-130/c4 | Trucco | I criminali si tradiscono da soli (TikTok) | FandomWire
