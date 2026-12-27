@@ -420,3 +420,7 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-22 | dia-40/c4 | Trucco | Gare di strada: resta dietro e accelera alla fine (rubber banding) | Notebookcheck
 2026-12-22 | dia-40/c5 | Segreto | Torre di Manifest Canyon: telefonata misteriosa forzando la capanna (senza spoiler) | PlayStation LifeStyle
 2026-12-22 | dia-40/c6 | Trucco | Covo di gang svuotato con cecchino silenziato e barile esplosivo | Game Rant
+2026-12-27 | dia-41/c1 | Trucco | Stazione di polizia di Hamlet: bombe adesive, Snap Gun, stanza delle prove, codice sul foglio | EZG / Power Up Gaming
+2026-12-27 | dia-41/c2 | Trucco | Mira con una mano: grilletto a metà, non con i fucili (Reddit) | Game Rant
+2026-12-27 | dia-41/c3 | Segreto | Tunnel della Leonida State Prison, pistola unica, codice 120113, garage a ovest di Ambrosia | Gfinity
+2026-12-27 | dia-41/c4 | Segreto | Tigre nel camion, alligatore Gary col cappello, donna e pitone a Gullet Marsh (Reddit) | GAMINGbible

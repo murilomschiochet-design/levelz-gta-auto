@@ -32,15 +32,13 @@
     "22:00"
   ],
   "longo_gameplay": false,
-  "curiosita_por_dia": 6,
+  "curiosita_por_dia": 4,
   "curiosita_layout": "tela_cheia",
   "horas_curiosita": [
-    "10:00",
     "12:00",
-    "14:30",
-    "17:00",
-    "19:30",
-    "22:00"
+    "15:00",
+    "18:00",
+    "21:00"
   ],
   "_explicacao_gameplay": "Desde 24/11 o canal é SÓ SHORTS DE CURIOSIDADE (curiosita.py): a rotina escreve curiosita_por_dia shorts (cenas da nossa gameplay trocando a cada 2-3 s + voz + legenda no meio), iguais no YouTube, Instagram e TikTok. Sem vídeo longo, sem cortes de gameplay da fila e sem cards. A fila (gameplay/fila.json) e os longos ficam guardados caso queira voltar."
 }
