@@ -436,3 +436,7 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-30 | tt-130/c2 | Segreto | Dolores protegge qualcosa (TikTok) | GAMINGbible
 2026-12-30 | tt-130/c3 | Segreto | L'auto di Jurassic Park (TikTok) | KeenGamer
 2026-12-30 | tt-130/c4 | Trucco | I criminali si tradiscono da soli (TikTok) | FandomWire
+2026-12-28 | dia-42 | Trucco | Randy: il partner porta l'auto, niente localizzatore (Reddit u/idkwatyouwantfromme) | TechJuice
+2026-12-28 | dia-42 | Scoperta | Clip/foto di GTA 6 e sospensioni Xbox/PS5 (Reddit sangobar) | Notebookcheck
+2026-12-28 | dia-42 | Scoperta | Vignettatura scura ai bordi, dibattito su r/GTA6 | Notebookcheck
+2026-12-28 | dia-42 | Trucco | Gioielleria: pistola silenziata sulle teche dopo aver disattivato la sicurezza | Kotaku
