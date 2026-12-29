@@ -440,3 +440,7 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-28 | dia-42 | Scoperta | Clip/foto di GTA 6 e sospensioni Xbox/PS5 (Reddit sangobar) | Notebookcheck
 2026-12-28 | dia-42 | Scoperta | Vignettatura scura ai bordi, dibattito su r/GTA6 | Notebookcheck
 2026-12-28 | dia-42 | Trucco | Gioielleria: pistola silenziata sulle teche dopo aver disattivato la sicurezza | Kotaku
+2026-12-29 | dia-43 | Scoperta | Glitch borsa del bottino con hot dog a Emerald Springs (Reddit, non confermato) | Power Up Gaming
+2026-12-29 | dia-43 | Trucco | Druthers State Bank dal balcone col camion, ~11.000$ | Power Up Gaming
+2026-12-29 | dia-43 | Segreto | Bottino (droga/gioielli) nelle cassette del water (Reddit u/Proud_Researcher5661) | IBTimes
+2026-12-29 | dia-43 | Segreto | Case CribCrash arredate, teoria safehouse tagliata (Reddit) | Dexerto
