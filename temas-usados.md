@@ -444,3 +444,7 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-29 | dia-43 | Trucco | Druthers State Bank dal balcone col camion, ~11.000$ | Power Up Gaming
 2026-12-29 | dia-43 | Segreto | Bottino (droga/gioielli) nelle cassette del water (Reddit u/Proud_Researcher5661) | IBTimes
 2026-12-29 | dia-43 | Segreto | Case CribCrash arredate, teoria safehouse tagliata (Reddit) | Dexerto
+2026-12-30 | dia-44/c1 | Trucco | Letame: limiti (guardie restano/tornano), spargitore dal contadino ubriaco (Reddit u/The_Struggling_Soul) | Notebookcheck
+2026-12-30 | dia-44/c2 | Trucco | Auto senza autista per la fuga: polizia, elicottero con barca, menu aiuto (Reddit) | Notebookcheck
+2026-12-30 | dia-44/c3 | Trucco | Cervo morto in banca: clienti scappano senza chiamare la polizia (Reddit: animali nei negozi) | Kotaku / Notebookcheck
+2026-12-30 | dia-44/c4 | Segreto | Call center di truffatori ad Ambrosia, Top Targets | Dexerto
