@@ -1,0 +1,8 @@
+ c1 12:00 IL TRUCCO DEL *LETAME* NON BASTA
+    ok: 22.1 s, 10 cenas
+ c2 15:00 FERMATI: USA L'*AUTO* SENZA AUTISTA
+    ok: 22.0 s, 10 cenas
+ c3 18:00 NESSUNO TI DICE DEL *CERVO* IN BANCA
+    ok: 21.1 s, 11 cenas
+ c4 21:00 IL *CALL CENTER* NASCOSTO DI GTA 6
+    ok: 20.5 s, 12 cenas
