@@ -448,3 +448,7 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-30 | dia-44/c2 | Trucco | Auto senza autista per la fuga: polizia, elicottero con barca, menu aiuto (Reddit) | Notebookcheck
 2026-12-30 | dia-44/c3 | Trucco | Cervo morto in banca: clienti scappano senza chiamare la polizia (Reddit: animali nei negozi) | Kotaku / Notebookcheck
 2026-12-30 | dia-44/c4 | Segreto | Call center di truffatori ad Ambrosia, Top Targets | Dexerto
+2026-12-31 | dia-45/c1 | Trucco | Glitch del caveau Fleeca di Ocean Beach: sparare alla maniglia, allarme attivo (Reddit) | Notebookcheck
+2026-12-31 | dia-45/c2 | Segreto | Vecchi cloni di Jason e Lucia vicino a Eager Beaver, Kelly (Reddit, teoria) | Power Up Gaming
+2026-12-31 | dia-45/c3 | Segreto | Veggente Scarlet Sun a Grayson, quarta parete (Reddit OisforOwesome) | GAMINGbible
+2026-12-31 | dia-45/c4 | Trucco | Stelle: bianca bordo nero, piena, rossa; Heat legato alla zona | Notebookcheck
