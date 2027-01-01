@@ -1,0 +1,8 @@
+ c1 12:00 LA POLIZIA SA DOVE TI *NASCONDI*
+    ok: 21.1 s, 9 cenas
+ c2 15:00 IL TRUCCO PER *LANCIARE* UN'AUTO
+    ok: 22.0 s, 10 cenas
+ c3 18:00 NESSUNO HA CAPITO *MANDY* E BERT
+    ok: 20.7 s, 9 cenas
+ c4 21:00 IL TRUCCO DEI *PACCHI* CHE TORNANO
+    ok: 22.2 s, 10 cenas
