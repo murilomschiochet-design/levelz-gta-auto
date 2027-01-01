@@ -452,3 +452,7 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2026-12-31 | dia-45/c2 | Segreto | Vecchi cloni di Jason e Lucia vicino a Eager Beaver, Kelly (Reddit, teoria) | Power Up Gaming
 2026-12-31 | dia-45/c3 | Segreto | Veggente Scarlet Sun a Grayson, quarta parete (Reddit OisforOwesome) | GAMINGbible
 2026-12-31 | dia-45/c4 | Trucco | Stelle: bianca bordo nero, piena, rossa; Heat legato alla zona | Notebookcheck
+2027-01-01 | dia-46/c1 | Scoperta | La polizia cerca dove ti nascondi davvero, test di minifat su 30 scenari (Reddit, non confermato) | Game Rant
+2027-01-01 | dia-46/c2 | Trucco | Spingere un'auto capovolta lontanissimo: tasto spingi + menu cambio personaggio (Reddit Praline_Ready) | Power Up Gaming
+2027-01-01 | dia-46/c3 | Segreto | Mandy e Bert: lui la spia, lei pulisce sangue, teoria serial killer (Reddit Maleficent_Pen1473) | GAMINGbible
+2027-01-01 | dia-46/c4 | Trucco | Pacchi di droga che ricompaiono vicino al lago Cottonmouth, limite se lasci la zona (Reddit SignalStill3901) | Notebookcheck
