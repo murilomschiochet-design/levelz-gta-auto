@@ -456,3 +456,7 @@ A rotina acrescenta uma linha por card: `AAAA-MM-DD | dia-XX/NN | tag | assunto 
 2027-01-01 | dia-46/c2 | Trucco | Spingere un'auto capovolta lontanissimo: tasto spingi + menu cambio personaggio (Reddit Praline_Ready) | Power Up Gaming
 2027-01-01 | dia-46/c3 | Segreto | Mandy e Bert: lui la spia, lei pulisce sangue, teoria serial killer (Reddit Maleficent_Pen1473) | GAMINGbible
 2027-01-01 | dia-46/c4 | Trucco | Pacchi di droga che ricompaiono vicino al lago Cottonmouth, limite se lasci la zona (Reddit SignalStill3901) | Notebookcheck
+2027-01-02 | dia-47/c1 | Trucco | Fine Capitolo 1 (Tourist Trap): perdi contanti, conto BuckMe, soldi del rifugio e auto di Jason; restano armi/vestiti/tatuaggi, Family Savings (Reddit r/GTA6) | Notebookcheck
+2027-01-02 | dia-47/c2 | Segreto | Devil's Rope Gauntlet blindata nel garage Hog Stars ad Ambrosia: tetto e lucernario, Moses senza tracker | Player.One
+2027-01-02 | dia-47/c3 | Scoperta | Polizia: storie opposte su Reddit (ignora chi ti attacca vs spara ai nemici), bug o design non chiarito (thread 15/12) | Gamebrief
+2027-01-02 | dia-47/c4 | Trucco | Trucco HDR/1080p per la grafica PS5 dopo la prima patch (Reddit u/Extra-Battle-1785), risultati misti | Dexerto
