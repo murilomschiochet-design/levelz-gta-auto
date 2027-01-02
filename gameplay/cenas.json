@@ -4775,7 +4775,8 @@
     "dia-23",
     "dia-24",
     "dia-36",
-    "dia-37"
+    "dia-37",
+    "dia-47"
    ]
   },
   {
@@ -4789,7 +4790,8 @@
     "dia-24",
     "dia-36",
     "dia-39",
-    "dia-43"
+    "dia-43",
+    "dia-47"
    ]
   },
   {
@@ -4822,7 +4824,8 @@
     "dia-23",
     "dia-25",
     "dia-27",
-    "dia-36"
+    "dia-36",
+    "dia-47"
    ]
   },
   {
@@ -4919,7 +4922,8 @@
     "dia-39",
     "dia-42",
     "dia-43",
-    "dia-44"
+    "dia-44",
+    "dia-47"
    ]
   },
   {
@@ -4942,7 +4946,8 @@
     "dia-35",
     "dia-42",
     "dia-43",
-    "dia-44"
+    "dia-44",
+    "dia-47"
    ]
   },
   {
@@ -5124,7 +5129,8 @@
     "dia-16",
     "dia-28",
     "dia-36",
-    "dia-37"
+    "dia-37",
+    "dia-47"
    ]
   },
   {
@@ -5177,7 +5183,8 @@
    "folha": "gameplay/cenas/folhas/20261121-222939-1.jpg",
    "usos": [
     "dia-16",
-    "dia-23"
+    "dia-23",
+    "dia-47"
    ]
   },
   {
@@ -5305,7 +5312,8 @@
    "usos": [
     "dia-17",
     "dia-25",
-    "dia-28"
+    "dia-28",
+    "dia-47"
    ]
   },
   {
@@ -5334,7 +5342,8 @@
     "dia-17",
     "dia-25",
     "dia-28",
-    "dia-39"
+    "dia-39",
+    "dia-47"
    ]
   },
   {
@@ -10662,7 +10671,8 @@
    "origem": "LB@988s",
    "folha": "gameplay/cenas/folhas/20261122-230202-4.jpg",
    "usos": [
-    "dia-40"
+    "dia-40",
+    "dia-47"
    ]
   },
   {
@@ -10706,7 +10716,8 @@
    "origem": "LB@1020s",
    "folha": "gameplay/cenas/folhas/20261122-230202-4.jpg",
    "usos": [
-    "dia-40"
+    "dia-40",
+    "dia-47"
    ]
   },
   {
@@ -10717,7 +10728,8 @@
    "origem": "LB@1028s",
    "folha": "gameplay/cenas/folhas/20261122-230202-4.jpg",
    "usos": [
-    "dia-40"
+    "dia-40",
+    "dia-47"
    ]
   },
   {
@@ -10728,7 +10740,8 @@
    "origem": "LB@1036s",
    "folha": "gameplay/cenas/folhas/20261122-230202-4.jpg",
    "usos": [
-    "dia-40"
+    "dia-40",
+    "dia-47"
    ]
   },
   {
@@ -10762,7 +10775,8 @@
    "origem": "LB@1060s",
    "folha": "gameplay/cenas/folhas/20261122-230202-4.jpg",
    "usos": [
-    "dia-15"
+    "dia-15",
+    "dia-47"
    ]
   },
   {
@@ -10773,7 +10787,8 @@
    "origem": "LB@1068s",
    "folha": "gameplay/cenas/folhas/20261122-230202-4.jpg",
    "usos": [
-    "dia-40"
+    "dia-40",
+    "dia-47"
    ]
   },
   {
@@ -10782,7 +10797,10 @@
    "sessao": "20261122-230202",
    "n": 133,
    "origem": "LB@1076s",
-   "folha": "gameplay/cenas/folhas/20261122-230202-4.jpg"
+   "folha": "gameplay/cenas/folhas/20261122-230202-4.jpg",
+   "usos": [
+    "dia-47"
+   ]
   },
   {
    "id": "20261122-230202-134",
@@ -10790,7 +10808,10 @@
    "sessao": "20261122-230202",
    "n": 134,
    "origem": "LB@1084s",
-   "folha": "gameplay/cenas/folhas/20261122-230202-4.jpg"
+   "folha": "gameplay/cenas/folhas/20261122-230202-4.jpg",
+   "usos": [
+    "dia-47"
+   ]
   },
   {
    "id": "20261122-230202-135",
@@ -10849,7 +10870,8 @@
    "origem": "LB@1132s",
    "folha": "gameplay/cenas/folhas/20261122-230202-4.jpg",
    "usos": [
-    "dia-15"
+    "dia-15",
+    "dia-47"
    ]
   },
   {
@@ -10967,7 +10989,8 @@
    "origem": "LB@1220s",
    "folha": "gameplay/cenas/folhas/20261122-230202-4.jpg",
    "usos": [
-    "dia-40"
+    "dia-40",
+    "dia-47"
    ]
   },
   {
@@ -10978,7 +11001,8 @@
    "origem": "LB@1228s",
    "folha": "gameplay/cenas/folhas/20261122-230202-4.jpg",
    "usos": [
-    "dia-15"
+    "dia-15",
+    "dia-47"
    ]
   },
   {
@@ -10987,7 +11011,10 @@
    "sessao": "20261122-230202",
    "n": 153,
    "origem": "LB@1236s",
-   "folha": "gameplay/cenas/folhas/20261122-230202-4.jpg"
+   "folha": "gameplay/cenas/folhas/20261122-230202-4.jpg",
+   "usos": [
+    "dia-47"
+   ]
   },
   {
    "id": "20261122-230202-154",
@@ -11041,7 +11068,8 @@
    "origem": "LB@1276s",
    "folha": "gameplay/cenas/folhas/20261122-230202-4.jpg",
    "usos": [
-    "dia-15"
+    "dia-15",
+    "dia-47"
    ]
   },
   {
@@ -12438,7 +12466,8 @@
    "folha": "gameplay/cenas/folhas/20261122-230202-8.jpg",
    "usos": [
     "dia-23",
-    "dia-37"
+    "dia-37",
+    "dia-47"
    ]
   },
   {
@@ -12449,7 +12478,8 @@
    "origem": "LB@2268s",
    "folha": "gameplay/cenas/folhas/20261122-230202-8.jpg",
    "usos": [
-    "dia-31"
+    "dia-31",
+    "dia-47"
    ]
   },
   {
@@ -12519,7 +12549,8 @@
    "folha": "gameplay/cenas/folhas/20261122-230202-8.jpg",
    "usos": [
     "dia-31",
-    "dia-37"
+    "dia-37",
+    "dia-47"
    ]
   },
   {
@@ -12542,7 +12573,8 @@
    "folha": "gameplay/cenas/folhas/20261122-230202-8.jpg",
    "usos": [
     "dia-31",
-    "dia-34"
+    "dia-34",
+    "dia-47"
    ]
   },
   {
@@ -12577,7 +12609,8 @@
    "origem": "LB@2364s",
    "folha": "gameplay/cenas/folhas/20261122-230202-8.jpg",
    "usos": [
-    "dia-31"
+    "dia-31",
+    "dia-47"
    ]
   },
   {
@@ -12586,7 +12619,10 @@
    "sessao": "20261122-230202",
    "n": 295,
    "origem": "LB@2372s",
-   "folha": "gameplay/cenas/folhas/20261122-230202-8.jpg"
+   "folha": "gameplay/cenas/folhas/20261122-230202-8.jpg",
+   "usos": [
+    "dia-47"
+   ]
   },
   {
    "id": "20261122-230202-296",
@@ -12600,7 +12636,8 @@
     "dia-28",
     "dia-35",
     "dia-36",
-    "dia-37"
+    "dia-37",
+    "dia-47"
    ]
   },
   {
@@ -12680,7 +12717,8 @@
    "usos": [
     "dia-28",
     "dia-35",
-    "dia-36"
+    "dia-36",
+    "dia-47"
    ]
   },
   {
@@ -12711,7 +12749,8 @@
    "origem": "LB@2452s",
    "folha": "gameplay/cenas/folhas/20261122-230202-8.jpg",
    "usos": [
-    "dia-35"
+    "dia-35",
+    "dia-47"
    ]
   },
   {
@@ -12784,7 +12823,8 @@
    "folha": "gameplay/cenas/folhas/20261122-230202-8.jpg",
    "usos": [
     "dia-34",
-    "dia-36"
+    "dia-36",
+    "dia-47"
    ]
   },
   {
@@ -12816,7 +12856,8 @@
    "usos": [
     "dia-34",
     "dia-35",
-    "dia-36"
+    "dia-36",
+    "dia-47"
    ]
   },
   {
@@ -12829,7 +12870,8 @@
    "usos": [
     "dia-34",
     "dia-35",
-    "dia-36"
+    "dia-36",
+    "dia-47"
    ]
   },
   {
@@ -12841,7 +12883,8 @@
    "folha": "gameplay/cenas/folhas/20261122-230202-8.jpg",
    "usos": [
     "dia-35",
-    "dia-36"
+    "dia-36",
+    "dia-47"
    ]
   },
   {
@@ -12879,7 +12922,8 @@
    "usos": [
     "dia-28",
     "dia-35",
-    "dia-36"
+    "dia-36",
+    "dia-47"
    ]
   },
   {
